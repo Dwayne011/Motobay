@@ -91,7 +91,7 @@ class StoreScreenshotTest {
         shot("3-bay-page")
         compose.onNodeWithText("Saved").performClick()
         compose.waitForIdle()
-        shot("4-saved")
+        shot("8-saved")
     }
 
     @Test fun store_dark() {
@@ -104,7 +104,7 @@ class StoreScreenshotTest {
         setApp(dark = false)
         compose.onAllNodesWithText("List", substring = true)[0].performClick()
         compose.waitForIdle()
-        shot("5-explore-list")
+        shot("x-explore-list")
     }
 
     /** The vehicle crime layer, and the bay page's crime section. */
@@ -116,16 +116,57 @@ class StoreScreenshotTest {
         compose.onNodeWithText("Done").performClick()
         compose.waitForIdle()
         compose.onNodeWithTag("crime-legend").assertExists()
-        shot("6-crime-layer-dark")
+        shot("7-crime-layer-dark")
         pickRussellSquare()
         compose.onNodeWithTag("bay-preview").performClick()
         compose.waitForIdle()
         compose.onNodeWithTag("vehicle-crime").performScrollTo()
         compose.waitForIdle()
-        shot("7-bay-crime-dark")
+        shot("x-bay-crime-dark")
+    }
+
+    /** Search: tap a recent place and the nearest bays show with walking times. */
+    @Test fun store_destination() {
+        app.user.addRecentPlace(uk.motobay.app.data.RecentPlace("British Museum", "Great Russell Street, London", 51.5194, -0.1270))
+        setApp(dark = false)
+        compose.onNodeWithText("Search a town, street or postcode").performClick()
+        compose.waitForIdle()
+        compose.onNodeWithText("British Museum").performClick()
+        compose.waitForIdle()
+        compose.onNodeWithTag("destination-card").assertExists()
+        shot("4-park-near-destination")
+    }
+
+    /** Fuel: the cheapest forecourts near Bloomsbury, from a real Fuel Finder file. */
+    @Test fun store_fuel() {
+        app.fuel.testDataset = javaClass.getResourceAsStream("/store/fuel-bloomsbury.json")!!.bufferedReader().readText()
+        setApp(dark = false)
+        compose.onNodeWithTag("layers-button").performClick()
+        compose.waitForIdle()
+        compose.onNodeWithText("Fuel prices").performClick()
+        compose.onNodeWithText("Done").performClick()
+        compose.waitForIdle()
+        compose.onNodeWithTag("fuel-card").assertExists()
+        shot("5-fuel-cheapest")
+    }
+
+    /** "I parked here" on a paid Camden bay before charging starts, with the RingGo button. */
+    @Test fun store_parked() {
+        org.robolectric.Shadows.shadowOf(app as android.app.Application).grantPermissions(android.Manifest.permission.POST_NOTIFICATIONS)
+        (app as TestMotoBayApplication).fixedNow = java.time.LocalDateTime.of(2026, 11, 10, 7, 40) // a Tuesday
+        setApp(dark = false)
+        app.openBayRequest.value = PARKED
+        compose.waitForIdle()
+        compose.onNodeWithTag("park-here").performScrollTo().performClick()
+        compose.waitForIdle()
+        compose.onNodeWithTag("parked-card").performScrollTo()
+        compose.waitForIdle()
+        shot("6-parked-reminder")
     }
 
     private companion object {
+        /** Queen Square, Bloomsbury: paid, RingGo, 9 spaces. */
+        const val PARKED = "node/3904746768"
         val SAVED = listOf(
             "node/6525047407", // Russell Square, 10 spaces
             "node/3831143377", // Red Lion Square

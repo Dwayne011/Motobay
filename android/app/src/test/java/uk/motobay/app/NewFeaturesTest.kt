@@ -171,6 +171,8 @@ class NewFeaturesTest {
         compose.waitForIdle()
         val fake = app.offlineAreas as FakeOfflineAreas
         assertEquals(small, fake.downloads.single().second)
+        // Saved in both map styles, so it still shows offline after switching theme.
+        assertEquals(2, fake.styles.single().size)
         compose.onNodeWithText("Delete").assertExists()
 
         app.user.updateSettings { it.copy(lastMap = CameraSnapshot(52.5, -2.0, 6.0, 50.0, -5.0, 55.0, 1.0)) }

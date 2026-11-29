@@ -24,6 +24,7 @@ import com.github.takahirom.roborazzi.captureRoboImage
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -99,11 +100,25 @@ class RiderFeaturesTest {
 
     @Test fun the_reminder_names_the_bay_and_the_time() {
         app.fixedNow = LocalDateTime.of(2026, 11, 10, 8, 15)
-        app.user.setParked(uk.motobay.app.data.Parked(islington.id, islington.title, islington.lat, islington.lon, Fee.Paid, islington.charged, 0))
+        val parkedAt = LocalDateTime.of(2026, 11, 10, 7, 0).epochMillis()
+        app.user.setParked(uk.motobay.app.data.Parked(islington.id, islington.title, islington.lat, islington.lon, Fee.Paid, islington.charged, parkedAt))
         uk.motobay.app.alerts.ChargeAlertReceiver().onReceive(app, android.content.Intent())
         val n = shadowOf(app.getSystemService(android.app.NotificationManager::class.java)).allNotifications.single()
         assertEquals("Aberdeen Road", shadowOf(n).contentTitle)
         assertEquals("Charging starts at 8.30am. Pay or move your bike.", shadowOf(n).contentText)
+    }
+
+    @Test fun parking_from_yesterday_is_forgotten() {
+        app.fixedNow = LocalDateTime.of(2026, 11, 10, 8, 15)
+        val parkedAt = LocalDateTime.of(2026, 11, 9, 7, 0).epochMillis() // over 24 hours ago
+        app.user.setParked(uk.motobay.app.data.Parked(islington.id, islington.title, islington.lat, islington.lon, Fee.Paid, islington.charged, parkedAt))
+        compose.setContent { Host(islington) }
+        compose.onNodeWithTag("parked-card").assertDoesNotExist()
+        compose.onNodeWithText("I parked here").assertExists()
+        // The old reminder doesn't fire either, and the stale spot is cleared.
+        uk.motobay.app.alerts.ChargeAlertReceiver().onReceive(app, android.content.Intent())
+        assertTrue(shadowOf(app.getSystemService(android.app.NotificationManager::class.java)).allNotifications.isEmpty())
+        assertNull(app.user.parked.value)
     }
 
     @Test fun pay_button_copies_the_location_code() {

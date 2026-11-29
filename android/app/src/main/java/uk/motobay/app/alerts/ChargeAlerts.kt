@@ -42,6 +42,10 @@ object ChargeAlerts {
             NotificationManagerCompat.from(context).cancel(NOTIFICATION_ID)
             return null
         }
+        if (parked.isExpired(app.now())) {
+            app.user.setParked(null)
+            return null
+        }
         val plan = parked.plan(app.now())
         if (plan is ParkingPlan.FreeUntil) {
             alarms.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, plan.alertAt.epochMillis(), pending)
@@ -63,6 +67,10 @@ object ChargeAlerts {
         val app = context.applicationContext as MotoBayApplication
         val parked = app.user.parked.value ?: return
         val now = app.now()
+        if (parked.isExpired(now)) {
+            app.user.setParked(null)
+            return
+        }
         // Work out the plan again rather than trusting the alarm (Android may deliver it late).
         val text = when (val p = parked.plan(now)) {
             is ParkingPlan.FreeUntil -> "Charging starts at ${clockText(now, p.startsAt)}. Pay or move your bike."

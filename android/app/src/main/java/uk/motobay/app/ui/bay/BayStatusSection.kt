@@ -47,7 +47,7 @@ fun BayStatusSection(bay: Bay, palette: AuroraPalette) {
     val account by app.auth.user.collectAsStateWithLifecycle()
     val status by remember(bay.id) { app.bayStatus.status(bay.id) }.collectAsStateWithLifecycle(null)
     val mine by remember(bay.id, account?.uid) { app.bayStatus.mine(bay.id) }.collectAsStateWithLifecycle(null)
-    val nowMillis = app.now().epochMillis()
+    val nowMillis = rememberMinuteClock().epochMillis()
 
     fun send(what: String, action: suspend () -> Unit) = requireSignIn {
         scope.launch {

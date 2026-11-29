@@ -127,6 +127,9 @@ open class FuelRepository(private val dir: File) {
     private val stampFile = File(dir, "fuel-prices.updated")
     private val mutex = Mutex()
     private var lastCheck = 0L
+    private val _failed = MutableStateFlow(false)
+    /** The last check failed and there are no prices to show (offline, or the download broke). */
+    val failed: StateFlow<Boolean> = _failed.asStateFlow()
 
     /** Tests only: a file to use instead of the download. */
     @androidx.annotation.VisibleForTesting
@@ -147,7 +150,10 @@ open class FuelRepository(private val dir: File) {
                     cacheFile.writeBytes(bytes)
                     stampFile.writeText(updated.toString())
                 }
-            }.onSuccess { lastCheck = System.currentTimeMillis() }
+            }.onSuccess {
+                lastCheck = System.currentTimeMillis()
+                _failed.value = false
+            }.onFailure { _failed.value = _data.value == null }
         }
     }
 
