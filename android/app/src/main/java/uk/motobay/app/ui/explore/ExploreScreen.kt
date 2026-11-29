@@ -1,5 +1,7 @@
 package uk.motobay.app.ui.explore
 
+import uk.motobay.app.ui.components.AuroraTextAction
+import androidx.compose.ui.platform.LocalUriHandler
 import uk.motobay.app.data.VehicleCrimeData
 import androidx.compose.material.icons.outlined.LocalPolice
 import android.Manifest
@@ -222,6 +224,7 @@ fun ExploreScreen(onOpenBay: (String) -> Unit, onOpenSupporter: () -> Unit = {})
     val fuelGrade by vm.fuelGrade.collectAsStateWithLifecycle()
     val cheapestFuel by vm.cheapestFuel.collectAsStateWithLifecycle()
     val fuelData by app.fuel.data.collectAsStateWithLifecycle()
+    val fuelFailed by app.fuel.failed.collectAsStateWithLifecycle()
     val nearDestination by vm.nearDestination.collectAsStateWithLifecycle()
     val selectedId by vm.selectedId.collectAsStateWithLifecycle()
     val userPosition by vm.userPosition.collectAsStateWithLifecycle()
@@ -556,8 +559,9 @@ fun ExploreScreen(onOpenBay: (String) -> Unit, onOpenSupporter: () -> Unit = {})
                                 ) {
                                     Column {
                                         FuelCard(
-                                            fuelGrade, cheapestFuel, loaded = fuelData != null, palette,
+                                            fuelGrade, cheapestFuel, loaded = fuelData != null, failed = fuelFailed, palette,
                                             onGrade = { vm.fuelGrade.value = it },
+                                            onRetry = vm::retryFuel,
                                             onGo = { s -> openDirections(context, s.lat, s.lon, s.title) },
                                         )
                                         Spacer(Modifier.height(10.dp))
@@ -732,29 +736,6 @@ private fun AuroraSearchCapsule(
                     tint = palette.searchIconIdle,
                     modifier = Modifier.padding(start = 8.dp).size(20.dp).clip(CircleShape).clickable(onClick = onClear),
                 )
-            } else {
-                // Telemetry status: a "Scanning" pill crossfades in while the map camera moves.
-                AnimatedContent(targetState = mapMoving, label = "ScanningStatusBadge") { scanning ->
-                    if (scanning) {
-                        Text(
-                            "Scanning",
-                            color = palette.accent,
-                            fontFamily = FrostFont,
-                            fontSize = 11.sp,
-                            lineHeight = 14.sp,
-                            fontWeight = FontWeight.Bold,
-                            maxLines = 1,
-                            softWrap = false,
-                            modifier = Modifier
-                                .padding(start = 8.dp)
-                                .height(22.dp)
-                                .clip(CircleShape)
-                                .background(palette.selected)
-                                .padding(horizontal = 8.dp)
-                                .wrapContentHeight(Alignment.CenterVertically),
-                        )
-                    }
-                }
             }
         }
     }
@@ -1052,7 +1033,7 @@ private fun Filters(
                     PulsingDot(palette.accent)
                     Spacer(Modifier.width(8.dp))
                     Text(
-                        "Telemetry Active \u2022 ${label.uppercase()} ($count ${if (count == 1) "bay" else "bays"})",
+                        "$count ${if (filters.price == PriceFilter.All) "" else label.lowercase() + " "}${if (count == 1) "bay" else "bays"} here",
                         color = palette.chipUnselectedText,
                         fontFamily = FrostFont,
                         fontSize = 12.sp,
@@ -1170,7 +1151,7 @@ private fun FiltersSheet(
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 AuroraOutlinedButton("Clear all", palette, onClick = onClear, modifier = Modifier.weight(1f).height(46.dp))
                 AuroraPrimaryButton(
-                    if (count == 1) "Show 1 bay" else "Show $count bays", palette, onClick = onDismiss,
+                    if (count == 1) "Show 1 bay here" else "Show $count bays here", palette, onClick = onDismiss,
                     modifier = Modifier.weight(1f).height(46.dp).testTag("filters-show"),
                 )
             }
@@ -1393,7 +1374,7 @@ private fun SelectedBayPreviewCard(
     val typeLabel = when (bay.fee) {
         Fee.Free -> if (bay.feeUnconfirmed) "Free (unconfirmed)" else "Free"
         Fee.Paid -> "Paid"
-        Fee.Unknown -> "Unknown rules"
+        Fee.Unknown -> "Price unknown"
     }
     val overline = buildString {
         append(typeLabel)
@@ -1543,15 +1524,21 @@ private fun DestinationCard(
  * The cheapest forecourts for the chosen grade near the rider: price and distance only,
  * every brand treated alike, as the Fuel Finder scheme asks.
  */
+/** GOV.UK's page for telling the Fuel Finder scheme a price or forecourt detail is wrong. */
+private const val FUEL_REPORT_URL = "https://www.gov.uk/guidance/report-an-error-in-fuel-prices-or-forecourt-details"
+
 @Composable
 private fun FuelCard(
     grade: FuelGrade,
     nearby: List<FuelNearby>,
     loaded: Boolean,
+    failed: Boolean,
     palette: AuroraPalette,
     onGrade: (FuelGrade) -> Unit,
+    onRetry: () -> Unit,
     onGo: (FuelStation) -> Unit,
 ) {
+    val uriHandler = LocalUriHandler.current
     Surface(
         shape = RoundedCornerShape(28.dp),
         color = palette.searchSurface,
@@ -1566,6 +1553,10 @@ private fun FuelCard(
                 }
             }
             when {
+                !loaded && failed -> Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text("Couldn't load fuel prices.", style = auroraStyle(13.sp, FontWeight.SemiBold, palette.cardSubtext), modifier = Modifier.weight(1f))
+                    AuroraTextAction("Try again", palette.searchIconActive, onClick = onRetry, modifier = Modifier.testTag("fuel-retry"))
+                }
                 !loaded -> Text("Loading fuel prices\u2026", style = auroraStyle(13.sp, FontWeight.SemiBold, palette.cardSubtext))
                 nearby.isEmpty() -> Text("No ${grade.short} prices within 5 miles.", style = auroraStyle(13.sp, FontWeight.SemiBold, palette.cardSubtext))
             }
@@ -1583,7 +1574,10 @@ private fun FuelCard(
                     Icon(Icons.Filled.Navigation, contentDescription = "Directions to ${n.station.title}", tint = palette.text2, modifier = Modifier.size(18.dp))
                 }
             }
-            Text("Prices from the government's Fuel Finder scheme.", style = auroraStyle(10.sp, color = palette.cardSubtext))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("Prices from the government's Fuel Finder scheme.", style = auroraStyle(10.sp, color = palette.cardSubtext), modifier = Modifier.weight(1f))
+                AuroraTextAction("Report a wrong price", palette.searchIconActive, onClick = { uriHandler.openUri(FUEL_REPORT_URL) })
+            }
         }
     }
 }
