@@ -7521,11 +7521,29 @@
 "postcode": "ME12",
 "street": "Bridge Road"
 },
+"node/14433640355@52.97691,-1.30865": {
+"area": "Ilkeston",
+"city": "Erewash",
+"postcode": "DE7",
+"street": "Brussells Terrace"
+},
 "node/1443454124@55.82038,-4.02231": {
 "area": "Hattonrigg",
 "city": "Bellshill",
 "postcode": "ML4",
 "street": "Campbell Street"
+},
+"node/14456431968@51.58742,-1.42698": {
+"area": "Belmont",
+"city": "Wantage",
+"postcode": "OX12",
+"street": "Newbury Street"
+},
+"node/14457294916@50.75820,-1.28767": {
+"area": "Osborne",
+"city": "East Cowes",
+"postcode": "PO32",
+"street": "Well Road"
 },
 "node/1458124761@52.48249,-1.89907": {
 "area": "Jewellery Quarter",
@@ -19361,6 +19379,12 @@
 "postcode": "LE4",
 "street": "Exploration Drive"
 },
+"way/460070484@51.51205,-2.55454": {
+"area": "Little Stoke",
+"city": "Bristol",
+"postcode": "BS34",
+"street": "New Road"
+},
 "way/469439555@50.71194,-1.98537": {
 "area": "Old Town",
 "city": "Poole",
@@ -19391,6 +19415,11 @@
 "street": "Main Street"
 },
 "way/495062815@50.85674,-2.15949": {
+"area": "Blandford Forum",
+"postcode": "DT11",
+"street": "Wimborne Road"
+},
+"way/495062815@50.85675,-2.15948": {
 "area": "Blandford Forum",
 "postcode": "DT11",
 "street": "Wimborne Road"
