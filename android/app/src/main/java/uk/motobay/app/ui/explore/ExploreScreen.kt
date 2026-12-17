@@ -774,6 +774,7 @@ private fun SuggestionsContent(
     onSavedBay: (Bay) -> Unit,
 ) {
     var tab by rememberSaveable { mutableStateOf(EmptyTab.Recent) }
+    val palette = auroraPalette()
     if (search.loading) WorkingLine("Searching\u2026", palette.accent, palette.selected, palette.cardSubtext, Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp))
     LazyColumn {
         if (search.query.trim().length < 2) {
