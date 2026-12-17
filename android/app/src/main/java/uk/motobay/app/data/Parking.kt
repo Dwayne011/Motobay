@@ -16,7 +16,13 @@ data class Parked(
     /** The bay's charged hours when the rider parked, so the alert doesn't depend on the bay file. */
     val charged: String? = null,
     val parkedAt: Long,
-)
+) {
+    /** Parked more than [PARKED_FOR_MS] ago: the rider has surely left, so no card and no alerts. */
+    fun isExpired(now: LocalDateTime): Boolean = now.epochMillis() - parkedAt > PARKED_FOR_MS
+}
+
+/** How long "I parked here" lasts if the rider never taps "I've left". */
+const val PARKED_FOR_MS = 24 * 60 * 60 * 1000L
 
 /** What the app can tell a rider who has just parked, and when to alert them. */
 sealed interface ParkingPlan {

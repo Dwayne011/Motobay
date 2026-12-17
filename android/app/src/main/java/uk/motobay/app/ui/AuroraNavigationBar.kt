@@ -1,5 +1,6 @@
 package uk.motobay.app.ui
 
+import uk.motobay.app.ui.theme.MotoMotion
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
@@ -75,9 +76,9 @@ fun RowScope.AuroraNavigationItem(
     onClick: () -> Unit,
     icon: @Composable (tint: Color) -> Unit,
 ) {
-    val pill by animateColorAsState(if (selected) palette.navPillActiveBg else Color.Transparent, label = "NavPill")
-    val edge by animateColorAsState(if (selected) palette.selectedBorder else Color.Transparent, label = "NavPillEdge")
-    val scale by animateFloatAsState(if (selected) 1f else 0.92f, spring(dampingRatio = 0.65f, stiffness = 400f), label = "NavPillScale")
+    val pill by animateColorAsState(if (selected) palette.navPillActiveBg else Color.Transparent, MotoMotion.snappy(), label = "NavPill")
+    val edge by animateColorAsState(if (selected) palette.selectedBorder else Color.Transparent, MotoMotion.snappy(), label = "NavPillEdge")
+    val scale by animateFloatAsState(if (selected) 1f else 0.92f, MotoMotion.snappy(), label = "NavPillScale")
     val tint = if (selected) palette.navIconActive else palette.navTextInactive
     Column(
         Modifier

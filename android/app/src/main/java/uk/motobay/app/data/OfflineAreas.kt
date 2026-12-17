@@ -22,8 +22,19 @@ import kotlin.math.floor
 import kotlin.math.ln
 import kotlin.math.tan
 
-/** A map area saved on the phone for use without signal. */
-data class OfflineArea(val id: Long, val name: String, val createdAt: Long, val bytes: Long, val complete: Boolean)
+/**
+ * A map area saved on the phone for use without signal. One area is a MapLibre region per map
+ * style (light and dark), so the map still shows offline after the theme changes; [regionIds]
+ * holds them all and [bytes] is their total.
+ */
+data class OfflineArea(
+    val id: Long,
+    val name: String,
+    val createdAt: Long,
+    val bytes: Long,
+    val complete: Boolean,
+    val regionIds: List<Long> = listOf(id),
+)
 
 /** Map areas downloaded for offline use. The bays themselves are always kept on the phone. */
 interface OfflineAreas {
@@ -34,9 +45,10 @@ interface OfflineAreas {
 
     fun refresh()
 
-    /** Downloads the map for [box] in the given style. Throws if it fails. */
-    suspend fun download(name: String, box: BBox, styleUrl: String)
+    /** Downloads the map for [box] once for each of [styleUrls]. Throws if any of them fails. */
+    suspend fun download(name: String, box: BBox, styleUrls: List<String>)
 
+    /** Deletes the area [id] names, with every style saved for it. */
     suspend fun delete(id: Long)
 }
 
@@ -78,6 +90,9 @@ class MapLibreOfflineAreas(private val context: Context) : OfflineAreas {
                 val regions = offlineRegions.orEmpty()
                 val result = mutableListOf<OfflineArea>()
                 if (regions.isEmpty()) _areas.value = emptyList()
+                fun publish() {
+                    if (result.size == regions.size) _areas.value = group(result)
+                }
                 regions.forEach { region ->
                     region.getStatus(object : OfflineRegion.OfflineRegionStatusCallback {
                         override fun onStatus(status: OfflineRegionStatus?) {
@@ -86,12 +101,12 @@ class MapLibreOfflineAreas(private val context: Context) : OfflineAreas {
                                 region.id, meta?.name ?: "Map area", meta?.createdAt ?: 0,
                                 status?.completedResourceSize ?: 0, status?.isComplete == true,
                             )
-                            if (result.size == regions.size) _areas.value = result.sortedByDescending { it.createdAt }
+                            publish()
                         }
 
                         override fun onError(error: String?) {
                             result += OfflineArea(region.id, "Map area", 0, 0, false)
-                            if (result.size == regions.size) _areas.value = result.sortedByDescending { it.createdAt }
+                            publish()
                         }
                     })
                 }
@@ -101,45 +116,25 @@ class MapLibreOfflineAreas(private val context: Context) : OfflineAreas {
         })
     }
 
-    override suspend fun download(name: String, box: BBox, styleUrl: String) {
+    /** One saved area per name and time: the regions [download] made together, one for each style. */
+    private fun group(regions: List<OfflineArea>): List<OfflineArea> =
+        regions.groupBy { if (it.createdAt > 0) "${it.name}\u0000${it.createdAt}" else "id:${it.id}" }.values
+            .map { g ->
+                val ids = g.map { it.id }.sorted()
+                g.first().copy(id = ids.first(), bytes = g.sumOf { it.bytes }, complete = g.all { it.complete }, regionIds = ids)
+            }
+            .sortedByDescending { it.createdAt }
+
+    override suspend fun download(name: String, box: BBox, styleUrls: List<String>) {
         val bounds = LatLngBounds.Builder().include(LatLng(box.south, box.west)).include(LatLng(box.north, box.east)).build()
-        val definition = OfflineTilePyramidRegionDefinition(
-            styleUrl, bounds, OFFLINE_MIN_ZOOM, OFFLINE_MAX_ZOOM, context.resources.displayMetrics.density,
-        )
         val meta = json.encodeToString(AreaMeta.serializer(), AreaMeta(name, System.currentTimeMillis())).encodeToByteArray()
-        val region = suspendCancellableCoroutine { cont ->
-            manager.createOfflineRegion(definition, meta, object : OfflineManager.CreateOfflineRegionCallback {
-                override fun onCreate(offlineRegion: OfflineRegion) = cont.resume(offlineRegion)
-                override fun onError(error: String) = cont.resumeWithException(IllegalStateException(error))
-            })
-        }
         _progress.value = 0f
         try {
-            suspendCancellableCoroutine { cont ->
-                region.setObserver(object : OfflineRegion.OfflineRegionObserver {
-                    override fun onStatusChanged(status: OfflineRegionStatus) {
-                        val required = status.requiredResourceCount.coerceAtLeast(1)
-                        _progress.value = (status.completedResourceCount.toFloat() / required).coerceIn(0f, 1f)
-                        if (status.isComplete) {
-                            region.setDownloadState(OfflineRegion.STATE_INACTIVE)
-                            if (cont.isActive) cont.resume(Unit)
-                        }
-                    }
-
-                    override fun onError(error: OfflineRegionError) {
-                        // Single tiles can fail and be retried by MapLibre; only stop on a hard error.
-                        if (error.reason == OfflineRegionError.REASON_NOT_FOUND) return
-                        region.setDownloadState(OfflineRegion.STATE_INACTIVE)
-                        if (cont.isActive) cont.resumeWithException(IllegalStateException(error.message))
-                    }
-
-                    override fun mapboxTileCountLimitExceeded(limit: Long) {
-                        region.setDownloadState(OfflineRegion.STATE_INACTIVE)
-                        if (cont.isActive) cont.resumeWithException(IllegalStateException("Too many map tiles"))
-                    }
-                })
-                region.setDownloadState(OfflineRegion.STATE_ACTIVE)
-                cont.invokeOnCancellation { region.setDownloadState(OfflineRegion.STATE_INACTIVE) }
+            styleUrls.forEachIndexed { i, styleUrl ->
+                val definition = OfflineTilePyramidRegionDefinition(
+                    styleUrl, bounds, OFFLINE_MIN_ZOOM, OFFLINE_MAX_ZOOM, context.resources.displayMetrics.density,
+                )
+                downloadRegion(definition, meta) { done -> _progress.value = (i + done) / styleUrls.size }
             }
         } finally {
             _progress.value = null
@@ -147,20 +142,60 @@ class MapLibreOfflineAreas(private val context: Context) : OfflineAreas {
         }
     }
 
+    private suspend fun downloadRegion(definition: OfflineTilePyramidRegionDefinition, meta: ByteArray, onProgress: (Float) -> Unit) {
+        val region = suspendCancellableCoroutine { cont ->
+            manager.createOfflineRegion(definition, meta, object : OfflineManager.CreateOfflineRegionCallback {
+                override fun onCreate(offlineRegion: OfflineRegion) = cont.resume(offlineRegion)
+                override fun onError(error: String) = cont.resumeWithException(IllegalStateException(error))
+            })
+        }
+        suspendCancellableCoroutine { cont ->
+            region.setObserver(object : OfflineRegion.OfflineRegionObserver {
+                override fun onStatusChanged(status: OfflineRegionStatus) {
+                    val required = status.requiredResourceCount.coerceAtLeast(1)
+                    onProgress((status.completedResourceCount.toFloat() / required).coerceIn(0f, 1f))
+                    if (status.isComplete) {
+                        region.setDownloadState(OfflineRegion.STATE_INACTIVE)
+                        if (cont.isActive) cont.resume(Unit)
+                    }
+                }
+
+                override fun onError(error: OfflineRegionError) {
+                    // Single tiles can fail and be retried by MapLibre; only stop on a hard error.
+                    if (error.reason == OfflineRegionError.REASON_NOT_FOUND) return
+                    region.setDownloadState(OfflineRegion.STATE_INACTIVE)
+                    if (cont.isActive) cont.resumeWithException(IllegalStateException(error.message))
+                }
+
+                override fun mapboxTileCountLimitExceeded(limit: Long) {
+                    region.setDownloadState(OfflineRegion.STATE_INACTIVE)
+                    if (cont.isActive) cont.resumeWithException(IllegalStateException("Too many map tiles"))
+                }
+            })
+            region.setDownloadState(OfflineRegion.STATE_ACTIVE)
+            cont.invokeOnCancellation { region.setDownloadState(OfflineRegion.STATE_INACTIVE) }
+        }
+    }
+
     override suspend fun delete(id: Long) {
+        val ids = _areas.value.firstOrNull { id in it.regionIds }?.regionIds ?: listOf(id)
+        ids.forEach { deleteRegion(it) }
+        refresh()
+    }
+
+    private suspend fun deleteRegion(id: Long) {
         val region = suspendCancellableCoroutine<OfflineRegion?> { cont ->
             manager.getOfflineRegion(id, object : OfflineManager.GetOfflineRegionCallback {
                 override fun onRegion(offlineRegion: OfflineRegion) = cont.resume(offlineRegion)
                 override fun onRegionNotFound() = cont.resume(null)
                 override fun onError(error: String) = cont.resumeWithException(IllegalStateException(error))
             })
-        } ?: return refresh()
+        } ?: return
         suspendCancellableCoroutine { cont ->
             region.delete(object : OfflineRegion.OfflineRegionDeleteCallback {
                 override fun onDelete() = cont.resume(Unit)
                 override fun onError(error: String) = cont.resumeWithException(IllegalStateException(error))
             })
         }
-        refresh()
     }
 }

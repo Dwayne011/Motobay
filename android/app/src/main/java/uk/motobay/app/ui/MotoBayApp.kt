@@ -1,5 +1,6 @@
 package uk.motobay.app.ui
 
+import uk.motobay.app.ui.theme.MotoMotion
 import androidx.compose.foundation.layout.Box
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
@@ -158,15 +159,15 @@ fun MotoBayApp(app: MotoBayApplication) {
     val content: @Composable () -> Unit = {
             // The colour pools sit behind every screen; the map covers them on Explore.
             Box(Modifier.fillMaxSize().frostBackdrop(palette)) {
-            // A quick fade between pages. The library default is a 700ms crossfade, which felt
-            // like a delay, and with see-through screens both pages showed at once.
+            // A fade between pages: in on the smooth spring, out quickly on the interactive one. The library
+            // default is a 700ms crossfade, which felt like a delay, and with see-through screens both pages showed at once.
             NavHost(
                 nav,
                 startDestination = ExploreDest,
-                enterTransition = { fadeIn(tween(180)) },
-                exitTransition = { fadeOut(tween(120)) },
-                popEnterTransition = { fadeIn(tween(180)) },
-                popExitTransition = { fadeOut(tween(120)) },
+                enterTransition = { fadeIn(MotoMotion.smooth()) },
+                exitTransition = { fadeOut(MotoMotion.interactive()) },
+                popEnterTransition = { fadeIn(MotoMotion.smooth()) },
+                popExitTransition = { fadeOut(MotoMotion.interactive()) },
             ) {
                 // Explore runs under the floating navigation; the other screens stop above it.
                 composable<ExploreDest> {

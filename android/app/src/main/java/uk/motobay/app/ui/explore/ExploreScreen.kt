@@ -1,5 +1,13 @@
 package uk.motobay.app.ui.explore
 
+import kotlinx.coroutines.delay
+import androidx.compose.animation.core.Animatable
+import uk.motobay.app.ui.components.WorkingLine
+import uk.motobay.app.ui.components.MovingRing
+import uk.motobay.app.ui.components.MovingBar
+import uk.motobay.app.ui.theme.MotoMotion
+import uk.motobay.app.ui.components.AuroraTextAction
+import androidx.compose.ui.platform.LocalUriHandler
 import uk.motobay.app.data.VehicleCrimeData
 import androidx.compose.material.icons.outlined.LocalPolice
 import android.Manifest
@@ -222,6 +230,7 @@ fun ExploreScreen(onOpenBay: (String) -> Unit, onOpenSupporter: () -> Unit = {})
     val fuelGrade by vm.fuelGrade.collectAsStateWithLifecycle()
     val cheapestFuel by vm.cheapestFuel.collectAsStateWithLifecycle()
     val fuelData by app.fuel.data.collectAsStateWithLifecycle()
+    val fuelFailed by app.fuel.failed.collectAsStateWithLifecycle()
     val nearDestination by vm.nearDestination.collectAsStateWithLifecycle()
     val selectedId by vm.selectedId.collectAsStateWithLifecycle()
     val userPosition by vm.userPosition.collectAsStateWithLifecycle()
@@ -308,7 +317,7 @@ fun ExploreScreen(onOpenBay: (String) -> Unit, onOpenSupporter: () -> Unit = {})
                     },
                 )
                 if (loadState == BayLoadState.Loading) {
-                    LinearProgressIndicator(Modifier.fillMaxWidth().align(Alignment.TopCenter))
+                    MovingBar(palette.accent, Color.Transparent, Modifier.align(Alignment.TopCenter).semantics { contentDescription = "Loading bays" })
                 }
                 if (addingBay) {
                     AddBayOverlay(onCancel = vm::cancelAddingBay, onNext = vm::confirmBayLocation)
@@ -349,7 +358,7 @@ fun ExploreScreen(onOpenBay: (String) -> Unit, onOpenSupporter: () -> Unit = {})
                             modifier = Modifier.size(44.dp),
                         ) {
                             Box(contentAlignment = Alignment.Center) {
-                                if (locating) CircularProgressIndicator(Modifier.size(20.dp), strokeWidth = 2.dp, color = palette.locateFabIcon)
+                                if (locating) MovingRing(palette.locateFabIcon, Modifier.size(20.dp))
                                 else Icon(Icons.Filled.MyLocation, contentDescription = "Show my location", Modifier.size(20.dp))
                             }
                         }
@@ -488,7 +497,7 @@ fun ExploreScreen(onOpenBay: (String) -> Unit, onOpenSupporter: () -> Unit = {})
                     if (!addingBay) {
                         // Search bar and filters stack in one column, so they never overlap
                         // whatever the phone's text size. The bar expands to full screen.
-                        val side by animateDpAsState(if (search.expanded) 0.dp else 16.dp, label = "searchSidePadding")
+                        val side by animateDpAsState(if (search.expanded) 0.dp else 16.dp, MotoMotion.smooth(), label = "searchSidePadding")
                         Column(
                             Modifier.onSizeChanged { if (!search.expanded) headerHeight = it.height },
                             verticalArrangement = Arrangement.spacedBy(12.dp),
@@ -514,8 +523,8 @@ fun ExploreScreen(onOpenBay: (String) -> Unit, onOpenSupporter: () -> Unit = {})
                                 // The picked bay's preview, fading in above the controls while the map is still.
                                 AnimatedVisibility(
                                     visible = selectedBay != null && compactView == CompactView.Map && !mapMoving,
-                                    enter = fadeIn(),
-                                    exit = fadeOut(),
+                                    enter = fadeIn(MotoMotion.smooth()),
+                                    exit = fadeOut(MotoMotion.interactive()),
                                 ) {
                                     val bay = selectedBay ?: return@AnimatedVisibility
                                     Column {
@@ -539,8 +548,8 @@ fun ExploreScreen(onOpenBay: (String) -> Unit, onOpenSupporter: () -> Unit = {})
                                 // "Park near my destination": after searching a street, postcode or place.
                                 AnimatedVisibility(
                                     visible = selectedBay == null && destination != null && compactView == CompactView.Map && !mapMoving,
-                                    enter = fadeIn(),
-                                    exit = fadeOut(),
+                                    enter = fadeIn(MotoMotion.smooth()),
+                                    exit = fadeOut(MotoMotion.interactive()),
                                 ) {
                                     val d = destination ?: return@AnimatedVisibility
                                     Column {
@@ -551,13 +560,14 @@ fun ExploreScreen(onOpenBay: (String) -> Unit, onOpenSupporter: () -> Unit = {})
                                 // The cheapest fuel near the rider, while the fuel layer is on.
                                 AnimatedVisibility(
                                     visible = fuelOn && selectedBay == null && destination == null && compactView == CompactView.Map && !mapMoving,
-                                    enter = fadeIn(),
-                                    exit = fadeOut(),
+                                    enter = fadeIn(MotoMotion.smooth()),
+                                    exit = fadeOut(MotoMotion.interactive()),
                                 ) {
                                     Column {
                                         FuelCard(
-                                            fuelGrade, cheapestFuel, loaded = fuelData != null, palette,
+                                            fuelGrade, cheapestFuel, loaded = fuelData != null, failed = fuelFailed, palette,
                                             onGrade = { vm.fuelGrade.value = it },
+                                            onRetry = vm::retryFuel,
                                             onGo = { s -> openDirections(context, s.lat, s.lon, s.title) },
                                         )
                                         Spacer(Modifier.height(10.dp))
@@ -732,29 +742,6 @@ private fun AuroraSearchCapsule(
                     tint = palette.searchIconIdle,
                     modifier = Modifier.padding(start = 8.dp).size(20.dp).clip(CircleShape).clickable(onClick = onClear),
                 )
-            } else {
-                // Telemetry status: a "Scanning" pill crossfades in while the map camera moves.
-                AnimatedContent(targetState = mapMoving, label = "ScanningStatusBadge") { scanning ->
-                    if (scanning) {
-                        Text(
-                            "Scanning",
-                            color = palette.accent,
-                            fontFamily = FrostFont,
-                            fontSize = 11.sp,
-                            lineHeight = 14.sp,
-                            fontWeight = FontWeight.Bold,
-                            maxLines = 1,
-                            softWrap = false,
-                            modifier = Modifier
-                                .padding(start = 8.dp)
-                                .height(22.dp)
-                                .clip(CircleShape)
-                                .background(palette.selected)
-                                .padding(horizontal = 8.dp)
-                                .wrapContentHeight(Alignment.CenterVertically),
-                        )
-                    }
-                }
             }
         }
     }
@@ -787,7 +774,8 @@ private fun SuggestionsContent(
     onSavedBay: (Bay) -> Unit,
 ) {
     var tab by rememberSaveable { mutableStateOf(EmptyTab.Recent) }
-    if (search.loading) LinearProgressIndicator(Modifier.fillMaxWidth())
+    val palette = auroraPalette()
+    if (search.loading) WorkingLine("Searching\u2026", palette.accent, palette.selected, palette.cardSubtext, Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp))
     LazyColumn {
         if (search.query.trim().length < 2) {
             item {
@@ -1036,7 +1024,10 @@ private fun Filters(
 ) {
     AnimatedContent(
         targetState = mapMoving,
-        transitionSpec = { (fadeIn() + expandVertically()) togetherWith (fadeOut() + shrinkVertically()) },
+        transitionSpec = {
+            (fadeIn(MotoMotion.smooth()) + expandVertically(MotoMotion.smooth())) togetherWith
+                (fadeOut(MotoMotion.interactive()) + shrinkVertically(MotoMotion.interactive()))
+        },
         label = "MapPanFilterCollapse",
     ) { moving ->
         if (moving) {
@@ -1052,7 +1043,7 @@ private fun Filters(
                     PulsingDot(palette.accent)
                     Spacer(Modifier.width(8.dp))
                     Text(
-                        "Telemetry Active \u2022 ${label.uppercase()} ($count ${if (count == 1) "bay" else "bays"})",
+                        "$count ${if (filters.price == PriceFilter.All) "" else label.lowercase() + " "}${if (count == 1) "bay" else "bays"} here",
                         color = palette.chipUnselectedText,
                         fontFamily = FrostFont,
                         fontSize = 12.sp,
@@ -1170,7 +1161,7 @@ private fun FiltersSheet(
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 AuroraOutlinedButton("Clear all", palette, onClick = onClear, modifier = Modifier.weight(1f).height(46.dp))
                 AuroraPrimaryButton(
-                    if (count == 1) "Show 1 bay" else "Show $count bays", palette, onClick = onDismiss,
+                    if (count == 1) "Show 1 bay here" else "Show $count bays here", palette, onClick = onDismiss,
                     modifier = Modifier.weight(1f).height(46.dp).testTag("filters-show"),
                 )
             }
@@ -1276,9 +1267,11 @@ private fun Odometer(count: Int, selected: Boolean, palette: AuroraPalette) {
         targetState = count,
         transitionSpec = {
             if (targetState > initialState) {
-                (slideInVertically { it } + fadeIn()) togetherWith (slideOutVertically { -it } + fadeOut())
+                (slideInVertically(MotoMotion.snappy()) { it } + fadeIn(MotoMotion.snappy())) togetherWith
+                    (slideOutVertically(MotoMotion.snappy()) { -it } + fadeOut(MotoMotion.snappy()))
             } else {
-                (slideInVertically { -it } + fadeIn()) togetherWith (slideOutVertically { it } + fadeOut())
+                (slideInVertically(MotoMotion.snappy()) { -it } + fadeIn(MotoMotion.snappy())) togetherWith
+                    (slideOutVertically(MotoMotion.snappy()) { it } + fadeOut(MotoMotion.snappy()))
             }
         },
         label = "OdometerCount",
@@ -1344,22 +1337,23 @@ private fun Pill(
     }
 }
 
-/** An 8dp dot that breathes while telemetry is live (still in previews and screenshot tests). */
+/**
+ * An 8dp dot that pulses while the map moves: after every 2.4 s of rest its opacity is nudged
+ * down and let go on the bouncy spring, kept between 30% and 100% (still in previews and tests).
+ */
 @Composable
 private fun PulsingDot(color: Color) {
-    val alpha = if (LocalInspectionMode.current) {
-        1f
-    } else {
-        val transition = rememberInfiniteTransition(label = "TelemetryDot")
-        val a by transition.animateFloat(
-            initialValue = 1f,
-            targetValue = 0.3f,
-            animationSpec = infiniteRepeatable(tween(700, easing = LinearEasing), RepeatMode.Reverse),
-            label = "TelemetryDotAlpha",
-        )
-        a
+    val alpha = remember { Animatable(1f) }
+    if (!LocalInspectionMode.current) {
+        LaunchedEffect(Unit) {
+            alpha.updateBounds(0.3f, 1f)
+            while (true) {
+                delay(2_400)
+                alpha.animateTo(1f, MotoMotion.bouncy(0.002f), initialVelocity = -MotoMotion.kick(0.6f))
+            }
+        }
     }
-    Box(Modifier.size(8.dp).graphicsLayer { this.alpha = alpha }.clip(CircleShape).background(color))
+    Box(Modifier.size(8.dp).graphicsLayer { this.alpha = alpha.value }.clip(CircleShape).background(color))
 }
 
 /** How much map the preview card and bottom controls cover, so a picked bay is flown above them. */
@@ -1393,7 +1387,7 @@ private fun SelectedBayPreviewCard(
     val typeLabel = when (bay.fee) {
         Fee.Free -> if (bay.feeUnconfirmed) "Free (unconfirmed)" else "Free"
         Fee.Paid -> "Paid"
-        Fee.Unknown -> "Unknown rules"
+        Fee.Unknown -> "Price unknown"
     }
     val overline = buildString {
         append(typeLabel)
@@ -1543,15 +1537,21 @@ private fun DestinationCard(
  * The cheapest forecourts for the chosen grade near the rider: price and distance only,
  * every brand treated alike, as the Fuel Finder scheme asks.
  */
+/** GOV.UK's page for telling the Fuel Finder scheme a price or forecourt detail is wrong. */
+private const val FUEL_REPORT_URL = "https://www.gov.uk/guidance/report-an-error-in-fuel-prices-or-forecourt-details"
+
 @Composable
 private fun FuelCard(
     grade: FuelGrade,
     nearby: List<FuelNearby>,
     loaded: Boolean,
+    failed: Boolean,
     palette: AuroraPalette,
     onGrade: (FuelGrade) -> Unit,
+    onRetry: () -> Unit,
     onGo: (FuelStation) -> Unit,
 ) {
+    val uriHandler = LocalUriHandler.current
     Surface(
         shape = RoundedCornerShape(28.dp),
         color = palette.searchSurface,
@@ -1566,6 +1566,10 @@ private fun FuelCard(
                 }
             }
             when {
+                !loaded && failed -> Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text("Couldn't load fuel prices.", style = auroraStyle(13.sp, FontWeight.SemiBold, palette.cardSubtext), modifier = Modifier.weight(1f))
+                    AuroraTextAction("Try again", palette.searchIconActive, onClick = onRetry, modifier = Modifier.testTag("fuel-retry"))
+                }
                 !loaded -> Text("Loading fuel prices\u2026", style = auroraStyle(13.sp, FontWeight.SemiBold, palette.cardSubtext))
                 nearby.isEmpty() -> Text("No ${grade.short} prices within 5 miles.", style = auroraStyle(13.sp, FontWeight.SemiBold, palette.cardSubtext))
             }
@@ -1583,7 +1587,10 @@ private fun FuelCard(
                     Icon(Icons.Filled.Navigation, contentDescription = "Directions to ${n.station.title}", tint = palette.text2, modifier = Modifier.size(18.dp))
                 }
             }
-            Text("Prices from the government's Fuel Finder scheme.", style = auroraStyle(10.sp, color = palette.cardSubtext))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("Prices from the government's Fuel Finder scheme.", style = auroraStyle(10.sp, color = palette.cardSubtext), modifier = Modifier.weight(1f))
+                AuroraTextAction("Report a wrong price", palette.searchIconActive, onClick = { uriHandler.openUri(FUEL_REPORT_URL) })
+            }
         }
     }
 }

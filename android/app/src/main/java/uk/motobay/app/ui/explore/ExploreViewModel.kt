@@ -3,6 +3,8 @@ package uk.motobay.app.ui.explore
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.FlowPreview
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -31,6 +33,8 @@ import uk.motobay.app.data.PlaceSuggestion
 import uk.motobay.app.data.friendlyMessage
 import uk.motobay.app.data.isFreeAt
 import uk.motobay.app.util.distanceMetres
+
+private const val FUEL_RETRY_MS = 60_000L
 
 enum class PriceFilter(val label: String) { All("All"), Free("Free"), Paid("Paid"), Unknown("Unknown") }
 enum class CompactView { Map, List }
@@ -341,10 +345,22 @@ class ExploreViewModel(private val app: MotoBayApplication) : ViewModel() {
     val fuelLayer = MutableStateFlow(false)
     val fuelGrade = MutableStateFlow(FuelGrade.E10)
 
+    private var fuelJob: Job? = null
+
+    /** While the layer is on, checks for prices every minute; the download itself only happens every 10 minutes once it has them. */
     fun toggleFuelLayer() {
         fuelLayer.update { !it }
-        if (fuelLayer.value) viewModelScope.launch { app.fuel.load() }
+        fuelJob?.cancel()
+        fuelJob = if (!fuelLayer.value) null else viewModelScope.launch {
+            while (true) {
+                app.fuel.load()
+                delay(FUEL_RETRY_MS)
+            }
+        }
     }
+
+    /** "Try again" on the fuel card after a failed download. */
+    fun retryFuel() { viewModelScope.launch { app.fuel.load() } }
 
     /** The cheapest forecourts for the chosen grade near the rider, or near the map centre. */
     val cheapestFuel: StateFlow<List<FuelNearby>> =

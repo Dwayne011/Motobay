@@ -1,5 +1,6 @@
 package uk.motobay.app.ui.settings
 
+import uk.motobay.app.ui.components.MovingBar
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -51,7 +52,6 @@ fun OfflineMapsPage(palette: AuroraPalette) {
     val settings by app.user.settings.collectAsStateWithLifecycle()
     val areas by app.offlineAreas.areas.collectAsStateWithLifecycle()
     val progress by app.offlineAreas.progress.collectAsStateWithLifecycle()
-    val dark = isAppInDarkTheme(settings.themeMode)
     LaunchedEffect(Unit) { app.offlineAreas.refresh() }
 
     val box = settings.lastMap?.box
@@ -65,13 +65,13 @@ fun OfflineMapsPage(palette: AuroraPalette) {
             when {
                 box == null -> "Open the Explore map first, then come back here to save the area it shows."
                 tooBig -> "The area on the map is too big to save. Zoom in on Explore to about a city's size, then try again."
-                else -> "Saves the map of the area last shown on Explore, so it works with no signal. Bays are always saved on your phone."
+                else -> "Saves the map of the area last shown on Explore, in light and dark, so it works with no signal. Bays are always saved on your phone."
             },
             style = auroraStyle(13.sp, FontWeight.SemiBold, palette.text2),
         )
         VSpace(10)
         progress?.let {
-            LinearProgressIndicator(progress = { it }, modifier = Modifier.fillMaxWidth().testTag("offline-progress"))
+            MovingBar(palette.accent, palette.selected, Modifier.testTag("offline-progress"), fraction = it)
             VSpace(4)
             Text("Downloading… ${(it * 100).toInt()}%", style = auroraStyle(12.sp, FontWeight.SemiBold, palette.cardSubtext))
         } ?: AuroraPrimaryButton(
@@ -84,7 +84,7 @@ fun OfflineMapsPage(palette: AuroraPalette) {
                 val name = app.allBays.value.values.filter { it.area != null && it in b }
                     .minByOrNull { distanceMetres(centre, it) }?.area ?: "Map area"
                 scope.launch {
-                    val ok = runCatching { app.offlineAreas.download(name, b, styleUrl(dark)) }.isSuccess
+                    val ok = runCatching { app.offlineAreas.download(name, b, listOf(styleUrl(false), styleUrl(true))) }.isSuccess
                     snackbar.showSnackbar(if (ok) "$name saved for offline use." else "Couldn't save the map. Check your connection and try again.")
                 }
             },

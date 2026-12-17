@@ -33,6 +33,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import uk.motobay.app.data.Bay
 import uk.motobay.app.ui.LocalApp
 import uk.motobay.app.ui.bay.ParkedCard
+import uk.motobay.app.ui.bay.rememberMinuteClock
 import uk.motobay.app.ui.components.AuroraCard
 import uk.motobay.app.ui.components.AuroraHeader
 import uk.motobay.app.ui.components.AuroraTag
@@ -59,7 +60,9 @@ fun SavedScreen(onOpenBay: (String) -> Unit) {
     val palette = auroraPalette()
     val favourites by app.user.favourites.collectAsStateWithLifecycle()
     val position by app.location.position.collectAsStateWithLifecycle()
-    val parked by app.user.parked.collectAsStateWithLifecycle()
+    val stored by app.user.parked.collectAsStateWithLifecycle()
+    val now = rememberMinuteClock()
+    val parked = stored?.takeUnless { it.isExpired(now) }
     val items = favourites.values
         .map { bay -> bay to position?.let { distanceMetres(it, bay) } }
         .sortedWith(compareBy({ it.second ?: 0.0 }, { it.first.title }))

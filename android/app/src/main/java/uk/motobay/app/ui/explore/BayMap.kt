@@ -2,12 +2,8 @@ package uk.motobay.app.ui.explore
 
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.Dispatchers
-import android.animation.TimeInterpolator
-import android.animation.ValueAnimator
 import android.graphics.PointF
 import android.view.ViewGroup
-import android.view.animation.LinearInterpolator
-import android.view.animation.PathInterpolator
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -22,12 +18,11 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.lerp
 import androidx.compose.animation.core.Animatable
-import androidx.compose.animation.core.spring
+import uk.motobay.app.ui.theme.MotoMotion
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.platform.LocalContext
@@ -178,45 +173,11 @@ internal fun styleUrl(dark: Boolean) =
 /** Used if the Graphite style can't be fetched. */
 private const val FALLBACK_DARK_STYLE = "https://tiles.openfreemap.org/styles/dark"
 
-/** M3 "emphasized decelerate" easing, for things entering the screen. */
-private val EMPHASIZED_DECELERATE = PathInterpolator(0.05f, 0.7f, 0.1f, 1f)
-/** M3 "standard" easing, for things moving within the screen. */
-private val STANDARD = PathInterpolator(0.2f, 0f, 0f, 1f)
 
 /** The selected pill's scale, and the ring that pulses under it. */
 private const val SELECTED_SCALE = 1.12f
 private const val PULSE_RADIUS_DP = 24f
-private const val PULSE_MS = 1400L
-
-/** How long pins take to fly out of a cluster / gather back into one. */
-private const val SPLIT_MS = 400L
-private const val GATHER_MS = 340L
-
-/** Drives [onFrame] with eased 0→1 progress from the display's frame clock, so it runs at the screen's refresh rate. */
-private suspend fun animateFrames(durationMs: Long, interpolator: TimeInterpolator, onFrame: (Float) -> Unit) {
-    val start = withFrameNanos { it }
-    while (true) {
-        val now = withFrameNanos { it }
-        val raw = ((now - start) / 1_000_000.0 / durationMs).coerceAtMost(1.0).toFloat()
-        onFrame(interpolator.getInterpolation(raw))
-        if (raw >= 1f) return
-    }
-}
-
-/** Runs [onFrame] with 0→1 (eased) for [durationMs] via a ValueAnimator; cancelled with the coroutine. */
-private suspend fun animate(durationMs: Long, interpolator: TimeInterpolator, onFrame: (Float) -> Unit) {
-    val animator = ValueAnimator.ofFloat(0f, 1f).apply {
-        duration = durationMs
-        this.interpolator = interpolator
-        addUpdateListener { onFrame(it.animatedValue as Float) }
-    }
-    try {
-        animator.start()
-        delay(durationMs)
-    } finally {
-        animator.cancel()
-    }
-}
+private const val PULSE_REST_MS = 2400L
 
 /** Suspends until MapLibre reports a fully rendered frame (all sources loaded), or [timeoutMs] passes. */
 private suspend fun MapView.awaitFullyRendered(timeoutMs: Long) {
@@ -541,18 +502,14 @@ fun BayMap(
             fun screen(lat: Double, lon: Double) = proj.toScreenLocation(LatLng(lat, lon)).let { Offset(it.x, it.y) }
             fun at(n: MapNode) = screen(n.lat, n.lon)
             val sprites = ArrayList<Sprite>()
-            val duration: Long
-            val easing: TimeInterpolator
             if (zoom > previous!!.zoom) {
                 // Zoomed in: each new pin or cluster flies out of the cluster it was in, which fades away.
-                duration = SPLIT_MS; easing = EMPHASIZED_DECELERATE
                 val origin = HashMap<String, Offset>()
                 previous.nodes.forEach { n -> val p = at(n); n.members.forEach { origin[it] = p } }
                 previous.nodes.filter { it.isCluster }.forEach { sprites += Sprite(images[images.key(it)], at(it), at(it), Fade.Out) }
                 target.forEach { n -> val end = at(n); sprites += Sprite(images[images.key(n)], origin[n.members.first()] ?: end, end, Fade.None) }
             } else {
                 // Zoomed out: the pins on screen slide into the cluster they now belong to, which fades in.
-                duration = GATHER_MS; easing = STANDARD
                 val dest = HashMap<String, Offset>()
                 target.forEach { n -> val p = at(n); n.members.forEach { dest[it] = p } }
                 target.filter { it.isCluster }.forEach { sprites += Sprite(images[images.key(it)], at(it), at(it), Fade.In) }
@@ -562,7 +519,7 @@ fun BayMap(
                 // Take over drawing: hide the map's markers and animate the same bitmaps on the canvas.
                 transition = Transition(sprites, 0f)
                 source.setGeoJson(FeatureCollection.fromFeatures(emptyList()))
-                animateFrames(duration, easing) { t -> transition = Transition(sprites, t) }
+                Animatable(0f).animateTo(1f, MotoMotion.smooth(0.001f)) { transition = Transition(sprites, value) }
                 // Hand back: load the real layout and keep the finished frame up until the map has drawn it.
                 show(target)
                 delay(32)
@@ -578,8 +535,8 @@ fun BayMap(
             val pins = s.getLayerAs<SymbolLayer>(BAY_PINS)
             val clusters = s.getLayerAs<SymbolLayer>(CLUSTERS)
             try {
-                animate(350, EMPHASIZED_DECELERATE) { t ->
-                    pins?.setProperties(iconOpacity(t)); clusters?.setProperties(iconOpacity(t))
+                Animatable(0f).animateTo(1f, MotoMotion.smooth(0.001f)) {
+                    pins?.setProperties(iconOpacity(value)); clusters?.setProperties(iconOpacity(value))
                 }
             } finally {
                 runCatching { pins?.setProperties(iconOpacity(1f)); clusters?.setProperties(iconOpacity(1f)) }
@@ -601,16 +558,19 @@ fun BayMap(
         images.install(s, listOf(key))
         source?.setGeoJson(selected.toNode().toFeature(images, iconKey = key))
         try {
-            // Springs up to 1.12x (spec: dampingRatio 0.65, stiffness 400)...
-            Animatable(1f).animateTo(SELECTED_SCALE, spring(dampingRatio = 0.65f, stiffness = 400f)) {
+            // Pops up to 1.12x on the snappy spring...
+            Animatable(1f).animateTo(SELECTED_SCALE, MotoMotion.snappy()) {
                 pin?.setProperties(iconSize(value))
             }
             pin?.setProperties(iconSize(SELECTED_SCALE))
-            // ...while a 48dp ring pulses out to 1.65x and fades, every 1400ms, for as long as the bay stays selected.
+            // ...then, after every 2.4 s of rest, a ring spreads out to 1.65x and fades on the smooth
+            // spring, for as long as the bay stays selected.
             while (true) {
-                animate(PULSE_MS, LinearInterpolator()) { t ->
-                    pulse?.setProperties(circleRadius(PULSE_RADIUS_DP * (1f + 0.65f * t)), circleOpacity(0.35f * (1f - t)))
+                Animatable(0f).animateTo(1f, MotoMotion.smooth(0.001f)) {
+                    pulse?.setProperties(circleRadius(PULSE_RADIUS_DP * (1f + 0.65f * value)), circleOpacity(0.35f * (1f - value)))
                 }
+                pulse?.setProperties(circleRadius(0f), circleOpacity(0f))
+                delay(PULSE_REST_MS)
             }
         } finally {
             runCatching {

@@ -84,11 +84,11 @@ All in `play/`:
 |---|---|---|
 | App icon | `icon-512.png` | 512 x 512 PNG |
 | Feature graphic | `feature-graphic.png` | 1024 x 500 PNG or JPEG |
-| Phone screenshots | `screenshots/1-explore-map.png` to `5-explore-list.png` | 2 to 8, 1080 x 1920 (9:16) |
+| Phone screenshots | `screenshots/1-explore-map.png` to `8-saved.png` | 2 to 8, 1080 x 1920 (9:16) |
 
-Suggested order: 1 map, 2 dark preview card, 3 bay page, 4 saved, 5 list.
+Order: 1 map, 2 dark preview card, 3 bay page with the RingGo button, 4 parking near a destination, 5 cheapest fuel nearby, 6 "You parked here" reminder, 7 vehicle crime layer (dark), 8 saved.
 
-The screenshots are the app's real screens with the real bay data over the real map (Bloomsbury, London). No ratings or comments are invented. To regenerate them: `node scripts/store/render_map.mjs android/app/src/test/resources/store` (after converting to JPEG), then `./gradlew testDebugUnitTest --tests "*StoreScreenshotTest*"`; the feature graphic and icon come from `node scripts/store/render_graphics.mjs`.
+The screenshots are the app's real screens with the real bay data over the real map (Bloomsbury, London). Fuel prices are a real Fuel Finder file from 29 November 2026. No ratings, comments or reports are invented. To regenerate them: `node scripts/store/render_map.mjs android/app/src/test/resources/store` (after converting to JPEG), then `./gradlew testDebugUnitTest --tests "*StoreScreenshotTest*"`; the feature graphic and icon come from `node scripts/store/render_graphics.mjs`.
 
 ## Data safety form
 

@@ -20,6 +20,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -29,7 +30,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import java.time.LocalDateTime
 import uk.motobay.app.alerts.ChargeAlerts
 import uk.motobay.app.data.Bay
 import uk.motobay.app.data.Parked
@@ -56,9 +59,11 @@ import uk.motobay.app.ui.theme.AuroraPalette
 @Composable
 fun ParkHereSection(bay: Bay, palette: AuroraPalette) {
     val app = LocalApp.current
-    val parked by app.user.parked.collectAsStateWithLifecycle()
+    val stored by app.user.parked.collectAsStateWithLifecycle()
+    val now = rememberMinuteClock()
+    val parked = stored?.takeUnless { it.isExpired(now) }
     if (parked?.bayId == bay.id) {
-        ParkedCard(parked!!, palette, onOpen = null)
+        ParkedCard(parked, palette, onOpen = null)
     } else {
         val park = rememberParkAction()
         AuroraOutlinedButton(
@@ -90,12 +95,24 @@ fun rememberParkAction(): (Bay) -> Unit {
     }
 }
 
+/** The app's clock, read again every minute so "free for 20 more minutes" and report ages stay true. */
+@Composable
+fun rememberMinuteClock(): LocalDateTime {
+    val app = LocalApp.current
+    return produceState(app.now()) {
+        while (true) {
+            delay(60_000)
+            value = app.now()
+        }
+    }.value
+}
+
 /** Where the rider parked and what to watch for. [onOpen] shows the bay (from the Saved tab). */
 @Composable
 fun ParkedCard(parked: Parked, palette: AuroraPalette, onOpen: (() -> Unit)?) {
     val app = LocalApp.current
     val context = LocalContext.current
-    val now = app.now()
+    val now = rememberMinuteClock()
     val plan = parked.plan(now)
     AuroraCard(palette, radius = 18, contentPadding = 14, modifier = Modifier.testTag("parked-card")) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {

@@ -12,10 +12,6 @@ enum class ThemeMode { System, Light, Dark }
 @Serializable
 data class Settings(
     val themeMode: ThemeMode = ThemeMode.System,
-    /** Seed for every M3 tonal palette, as ARGB. */
-    val sourceColor: Long = DEFAULT_SOURCE_COLOR,
-    /** Android 12+: take colours from the wallpaper instead of the seed. */
-    val wallpaperColors: Boolean = false,
     val displayName: String = "",
     /** The first-launch "guidance only, no PCN liability" notice has been read. */
     val disclaimerAccepted: Boolean = false,
@@ -29,12 +25,7 @@ data class Settings(
     val blocked: List<BlockedUser> = emptyList(),
     /** The rider's last known position, for the home-screen widget. Only on the phone. */
     val lastFix: LastFix? = null,
-) {
-    companion object {
-        const val DEFAULT_SOURCE_COLOR = 0xFF0B6E99
-        val PRESETS = listOf(0xFF0B6E99, 0xFF6750A4, 0xFFB3261E, 0xFF386A20, 0xFF8B5000, 0xFF006A6A)
-    }
-}
+)
 
 @Serializable
 data class CameraSnapshot(

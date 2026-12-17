@@ -26,7 +26,7 @@ import java.time.LocalDateTime
 /** The nearest bay that's free to park in right now, and how far it is. */
 data class NearestFree(val bay: Bay, val metres: Double, val detail: String)
 
-/** How far the widget looks. Further than this, it says there's nothing near. */
+/** How far the widget looks (about 3 miles). Further than this, it says there's nothing near. */
 const val WIDGET_RADIUS_METRES = 5_000.0
 
 /**
@@ -51,7 +51,7 @@ fun nearestFree(bays: Collection<Bay>, from: LatLon, now: LocalDateTime, support
 /**
  * Home-screen widget: the nearest free bay to where the rider last opened MotoBays. A
  * widget can't use location in the background (the app never asks for that), so it uses
- * the last position the app saw, and says so. Tapping it opens the bay.
+ * the last position the app saw. Tapping it opens the bay.
  */
 class NearestFreeWidget : AppWidgetProvider() {
     override fun onUpdate(context: Context, manager: AppWidgetManager, ids: IntArray) {
@@ -88,7 +88,7 @@ class NearestFreeWidget : AppWidgetProvider() {
                     views.setViewVisibility(R.id.widget_detail, View.GONE)
                 }
                 result == null -> {
-                    views.setTextViewText(R.id.widget_title, "No free bay within 5 km")
+                    views.setTextViewText(R.id.widget_title, "No free bay within 3 miles")
                     views.setViewVisibility(R.id.widget_detail, View.GONE)
                 }
                 else -> {
