@@ -1,5 +1,7 @@
 package uk.motobay.app.ui.bay
 
+import uk.motobay.app.ui.components.WorkingLine
+import uk.motobay.app.ui.theme.MotoMotion
 import uk.motobay.app.data.BayCrime
 import android.content.Intent
 import uk.motobay.app.ui.components.feeText
@@ -148,7 +150,7 @@ fun BayDetailRoute(id: String, onBack: () -> Unit) {
             val bay = allBays[id]
             when {
                 bay != null -> BayDetailContent(bay, onDeleted = onBack, onBack = onBack)
-                loadState == BayLoadState.Loading -> CircularProgressIndicator(Modifier.align(Alignment.Center), color = palette.searchIconActive)
+                loadState == BayLoadState.Loading -> WorkingLine("Loading bays\u2026", palette.searchIconActive, palette.selected, palette.cardSubtext, Modifier.align(Alignment.Center).padding(horizontal = 48.dp))
                 else -> Column(Modifier.padding(16.dp)) {
                     IconButton(onClick = onBack) { Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Back", tint = palette.cardTitleText) }
                     Text(
@@ -482,7 +484,7 @@ private fun RateBay(bay: Bay, palette: AuroraPalette) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             for (n in 1..5) {
                 val filled = n <= shown
-                val scale by animateFloatAsState(if (filled) 1f else 0.88f, spring(dampingRatio = 0.5f, stiffness = 500f), label = "star$n")
+                val scale by animateFloatAsState(if (filled) 1f else 0.88f, MotoMotion.snappy(), label = "star$n")
                 Box(
                     Modifier
                         .size(44.dp)

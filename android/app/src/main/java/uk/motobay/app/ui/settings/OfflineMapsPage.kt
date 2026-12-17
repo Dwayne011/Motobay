@@ -1,5 +1,6 @@
 package uk.motobay.app.ui.settings
 
+import uk.motobay.app.ui.components.MovingBar
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -70,7 +71,7 @@ fun OfflineMapsPage(palette: AuroraPalette) {
         )
         VSpace(10)
         progress?.let {
-            LinearProgressIndicator(progress = { it }, modifier = Modifier.fillMaxWidth().testTag("offline-progress"))
+            MovingBar(palette.accent, palette.selected, Modifier.testTag("offline-progress"), fraction = it)
             VSpace(4)
             Text("Downloading… ${(it * 100).toInt()}%", style = auroraStyle(12.sp, FontWeight.SemiBold, palette.cardSubtext))
         } ?: AuroraPrimaryButton(
