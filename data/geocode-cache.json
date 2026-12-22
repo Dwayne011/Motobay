@@ -933,6 +933,12 @@
 "postcode": "NW6",
 "street": "Iverson Road"
 },
+"council/camden/kilburn-priory-46138059@51.53581,-0.18988": {
+"area": "South Hampstead",
+"city": "London",
+"postcode": "NW6",
+"street": "Kilburn Priory"
+},
 "council/camden/kilburn-vale-46043508@51.53832,-0.19140": {
 "area": "Kilburn",
 "city": "London",
@@ -1811,6 +1817,363 @@
 "postcode": "EN2",
 "street": "The Town"
 },
+"council/hackney/alconbury-road-25363583@51.56237,-0.06565": {
+"area": "Upper Clapton",
+"city": "London",
+"postcode": "N16",
+"street": "Northwold Road"
+},
+"council/hackney/amhurst-road-25371548@51.55673,-0.07410": {
+"area": "Shacklewell",
+"city": "London",
+"postcode": "N16",
+"street": "Amhurst Road"
+},
+"council/hackney/andrews-road-25371565@51.53458,-0.06045": {
+"area": "Haggerston",
+"city": "London",
+"postcode": "E8",
+"street": "Andrews Road"
+},
+"council/hackney/baches-street-25324137@51.52765,-0.08579": {
+"area": "Hoxton",
+"city": "London",
+"postcode": "N1",
+"street": "Bache's Street"
+},
+"council/hackney/barbauld-road-25371555@51.55781,-0.08183": {
+"area": "London",
+"postcode": "N16"
+},
+"council/hackney/barnabas-road-25371554@51.54811,-0.04246": {
+"area": "Clapton Park",
+"city": "London",
+"postcode": "E9",
+"street": "Barnabas Road"
+},
+"council/hackney/blackstock-road-25323716@51.56134,-0.09922": {
+"area": "Brownswood Park",
+"city": "London",
+"postcode": "N4",
+"street": "Blackstock Road"
+},
+"council/hackney/broadway-estate-25357233@51.53618,-0.06121": {
+"area": "Haggerston",
+"city": "London",
+"postcode": "E8",
+"street": "Jackman Street"
+},
+"council/hackney/brooke-road-25371559@51.55978,-0.05737": {
+"area": "London Borough of Hackney",
+"city": "London"
+},
+"council/hackney/burma-court-estate-25111310@51.55605,-0.08901": {
+"area": "London Borough of Hackney",
+"city": "London"
+},
+"council/hackney/buttesland-street-25324117@51.52862,-0.08400": {
+"area": "Hoxton",
+"city": "London",
+"postcode": "N1",
+"street": "Buttesland Street"
+},
+"council/hackney/calvert-avenue-25371545@51.52648,-0.07781": {
+"area": "Shoreditch",
+"city": "London",
+"postcode": "E1",
+"street": "Hackney Road"
+},
+"council/hackney/clarence-road-25361825@51.55567,-0.05608": {
+"area": "Lower Clapton",
+"city": "London",
+"postcode": "E5",
+"street": "Clarence Road"
+},
+"council/hackney/clere-street-25323710@51.52394,-0.08501": {
+"area": "Shoreditch",
+"city": "London",
+"postcode": "EC2A",
+"street": "Clere Street"
+},
+"council/hackney/clifden-road-25371556@51.55199,-0.04437": {
+"area": "Clapton Park",
+"city": "London",
+"postcode": "E5",
+"street": "Chatsworth Road"
+},
+"council/hackney/colvestone-crescent-25114287@51.54894,-0.07297": {
+"area": "De Beauvoir Town",
+"city": "London",
+"postcode": "E8",
+"street": "Time Square"
+},
+"council/hackney/colville-estate-25357240@51.53706,-0.08637": {
+"area": "Colville Estate",
+"city": "London",
+"postcode": "N1",
+"street": "Bridport Place"
+},
+"council/hackney/defoe-road-25371563@51.56200,-0.07899": {
+"area": "Stoke Newington",
+"city": "London",
+"postcode": "N16",
+"street": "Defoe Road"
+},
+"council/hackney/drysdale-street-25357207@51.52801,-0.07858": {
+"area": "Shoreditch",
+"city": "London",
+"postcode": "N1",
+"street": "Drysdale Street"
+},
+"council/hackney/drysdale-street-25360079@51.52803,-0.07886": {
+"area": "Shoreditch",
+"city": "London",
+"postcode": "N1",
+"street": "Drysdale Street"
+},
+"council/hackney/dunston-street-25371552@51.53720,-0.07542": {
+"area": "De Beauvoir Town",
+"city": "London",
+"postcode": "E8",
+"street": "Dunston Street"
+},
+"council/hackney/dysart-street-25323704@51.52167,-0.08428": {
+"area": "Shoreditch",
+"city": "London",
+"postcode": "EC2A",
+"street": "Wilson Street"
+},
+"council/hackney/eagle-wharf-road-25324119@51.53473,-0.09039": {
+"area": "De Beauvoir Town",
+"city": "London",
+"postcode": "N1",
+"street": "Eagle Wharf Road"
+},
+"council/hackney/evelyn-walk-25324129@51.53121,-0.08789": {
+"area": "London Borough of Hackney",
+"city": "London"
+},
+"council/hackney/garden-walk-25357211@51.52578,-0.08192": {
+"area": "Shoreditch",
+"city": "London",
+"postcode": "EC2A",
+"street": "Garden Walk"
+},
+"council/hackney/glyn-road-25366698@51.54908,-0.03989": {
+"area": "Clapton Park",
+"city": "London",
+"postcode": "E5",
+"street": "Glyn Road"
+},
+"council/hackney/gunton-road-25371562@51.56116,-0.05686": {
+"area": "Upper Clapton",
+"city": "London",
+"postcode": "E5",
+"street": "Upper Clapton Road"
+},
+"council/hackney/hill-court-estate-25368242@51.56710,-0.08170": {
+"area": "London Borough of Hackney",
+"city": "London"
+},
+"council/hackney/hoxton-square-25357218@51.52740,-0.08155": {
+"area": "Shoreditch",
+"city": "London",
+"postcode": "N1",
+"street": "Hoxton Square"
+},
+"council/hackney/hoxton-square-25357220@51.52804,-0.08152": {
+"area": "Shoreditch",
+"city": "London",
+"postcode": "N1",
+"street": "Hoxton Square"
+},
+"council/hackney/hoxton-street-25323727@51.53430,-0.08040": {
+"area": "The Whitmore",
+"city": "London",
+"postcode": "N1",
+"street": "Nuttall Street"
+},
+"council/hackney/hoxton-street-25323728@51.53011,-0.08030": {
+"area": "Shoreditch",
+"city": "London",
+"postcode": "N1",
+"street": "Hoxton Street"
+},
+"council/hackney/hoxton-street-25362636@51.53371,-0.08009": {
+"area": "De Beauvoir Town",
+"city": "London",
+"postcode": "N1",
+"street": "Hoxton Street"
+},
+"council/hackney/joseph-court-estate-25366883@51.57487,-0.07892": {
+"area": "London Borough of Hackney",
+"city": "London"
+},
+"council/hackney/kingsland-passage-25323700@51.54631,-0.07609": {
+"area": "De Beauvoir Town",
+"city": "London",
+"postcode": "N16",
+"street": "Kingsland Passage"
+},
+"council/hackney/kingsland-road-25323714@51.54295,-0.07610": {
+"area": "De Beauvoir Town",
+"city": "London",
+"postcode": "E8",
+"street": "Kingsland Road"
+},
+"council/hackney/lauriston-road-25371557@51.53678,-0.04421": {
+"area": "Victoria Park Village",
+"city": "London",
+"postcode": "E9",
+"street": "Gore Road"
+},
+"council/hackney/lordship-park-25371550@51.56404,-0.09180": {
+"area": "Brownswood Park",
+"city": "London",
+"postcode": "N16",
+"street": "Lordship Park"
+},
+"council/hackney/marlborough-avenue-25357227@51.53598,-0.06726": {
+"area": "De Beauvoir Town",
+"city": "London",
+"postcode": "E8",
+"street": "Marlborough Avenue"
+},
+"council/hackney/mentmore-terrace-25371551@51.54003,-0.05780": {
+"area": "Hackney",
+"city": "London",
+"postcode": "E8",
+"street": "Mentmore Terrace"
+},
+"council/hackney/micawber-street-25323721@51.53010,-0.09417": {
+"area": "Hoxton",
+"city": "London",
+"postcode": "N1",
+"street": "Micawber Street"
+},
+"council/hackney/nisbet-house-25359805@51.54823,-0.04177": {
+"area": "London Borough of Hackney",
+"city": "London",
+"postcode": "E9"
+},
+"council/hackney/poole-road-25371558@51.54417,-0.04624": {
+"area": "Hackney",
+"city": "London",
+"postcode": "E9",
+"street": "Poole Road"
+},
+"council/hackney/provost-street-25323719@51.52910,-0.08867": {
+"area": "Hoxton",
+"city": "London",
+"postcode": "N1",
+"street": "Provost Street"
+},
+"council/hackney/ravensdale-road-25371561@51.57480,-0.07185": {
+"area": "Upper Clapton",
+"city": "London",
+"postcode": "N16",
+"street": "Ravensdale Road"
+},
+"council/hackney/reading-lane-25372869@51.54464,-0.05705": {
+"area": "Hackney",
+"city": "London",
+"postcode": "E8",
+"street": "Florfield Road"
+},
+"council/hackney/redchurch-street-25357224@51.52429,-0.07629": {
+"area": "London Borough of Hackney",
+"city": "London"
+},
+"council/hackney/sherry-s-wharf-estate-25357239@51.55233,-0.03183": {
+"area": "Sherrys Wharf",
+"city": "London",
+"postcode": "E9",
+"street": "Jarrow Way"
+},
+"council/hackney/somerfield-road-25323717@51.56346,-0.10203": {
+"area": "Brownswood Park",
+"city": "London",
+"postcode": "N4",
+"street": "Somerfield Road"
+},
+"council/hackney/st-marks-rise-25323711@51.54921,-0.07095": {
+"area": "De Beauvoir Town",
+"city": "London",
+"postcode": "E8",
+"street": "St Mark's Rise"
+},
+"council/hackney/stamford-road-25323707@51.54475,-0.07636": {
+"area": "De Beauvoir Town",
+"city": "London",
+"postcode": "E8",
+"street": "Kingsland Road"
+},
+"council/hackney/tyssen-road-25371549@51.55929,-0.07383": {
+"area": "Upper Clapton",
+"city": "London",
+"postcode": "N16",
+"street": "Stoke Newington High Street"
+},
+"council/hackney/wallis-road-25371553@51.54434,-0.02463": {
+"area": "East Wick",
+"city": "London",
+"postcode": "E9",
+"street": "Wallis Road"
+},
+"council/hackney/warburton-estate-25357236@51.53881,-0.05892": {
+"area": "Hackney",
+"city": "London",
+"postcode": "E8",
+"street": "Exmouth Place"
+},
+"council/hackney/well-street-25371547@51.54008,-0.05391": {
+"area": "Victoria Park Village",
+"city": "London",
+"postcode": "E9",
+"street": "Well Street"
+},
+"council/hackney/west-bank-25371560@51.57078,-0.07879": {
+"area": "Stamford Hill",
+"city": "London",
+"postcode": "N16",
+"street": "West Bank"
+},
+"council/hackney/westland-place-25323720@51.52862,-0.09021": {
+"area": "Hoxton",
+"city": "London",
+"postcode": "N1",
+"street": "Westland Place"
+},
+"council/hackney/willow-street-25323692@51.52524,-0.08327": {
+"area": "Shoreditch",
+"city": "London",
+"postcode": "EC2A",
+"street": "Willow Street"
+},
+"council/hackney/wilson-street-25323687@51.52087,-0.08497": {
+"area": "Shoreditch",
+"city": "London",
+"postcode": "EC2A",
+"street": "Wilson Street"
+},
+"council/hackney/wilson-street-25323688@51.52116,-0.08486": {
+"area": "Shoreditch",
+"city": "London",
+"postcode": "EC2A",
+"street": "Wilson Street"
+},
+"council/hackney/windus-road-25371564@51.56620,-0.07261": {
+"area": "Upper Clapton",
+"city": "London",
+"postcode": "N16",
+"street": "Stamford Hill"
+},
+"council/hackney/wrens-park-estate-25357230@51.56500,-0.05659": {
+"area": "Upper Clapton",
+"city": "London",
+"postcode": "E5",
+"street": "Muston Road"
+},
 "council/hillingdon/belmont-road@51.54720,-0.48017": {
 "area": "Hillingdon",
 "city": "London Borough of Hillingdon",
@@ -2576,6 +2939,70 @@
 "council/islington/yerbury-road-54166@51.55903,-0.12607": {
 "area": "London Borough of Islington",
 "city": "London"
+},
+"council/kensingtonchelsea/cadogan-square-opp-no-60@51.49504,-0.16150": {
+"area": "Hans Town",
+"city": "London",
+"postcode": "SW1X",
+"street": "Cadogan Square"
+},
+"council/kensingtonchelsea/campden-hill-road-opp-no-120@51.50671,-0.19868": {
+"area": "Kensington",
+"city": "London",
+"postcode": "W8",
+"street": "Campden Hill Road"
+},
+"council/kensingtonchelsea/cornwall-gardens-opp-no-86@51.49639,-0.18459": {
+"area": "South Kensington",
+"city": "London",
+"postcode": "SW7",
+"street": "Cornwall Gardens"
+},
+"council/kensingtonchelsea/courtfield-gardens-south-opp-nos-74-75@51.49278,-0.18745": {
+"area": "South Kensington",
+"city": "London",
+"postcode": "SW5",
+"street": "Courtfield Gardens"
+},
+"council/kensingtonchelsea/hornton-street-f-w-no-116-kensington-high-street@51.50106,-0.19304": {
+"area": "Kensington",
+"city": "London",
+"postcode": "W8",
+"street": "Kensington High Street"
+},
+"council/kensingtonchelsea/lansdowne-road-o-s-no-45@51.51118,-0.20854": {
+"area": "Notting Hill",
+"city": "London",
+"postcode": "W11",
+"street": "Lansdowne Road"
+},
+"council/kensingtonchelsea/lexham-gardens-west-o-s-no-57@51.49574,-0.19154": {
+"area": "Earl's Court",
+"city": "London",
+"postcode": "W8",
+"street": "Lexham Gardens"
+},
+"council/kensingtonchelsea/nevern-square-opp-no-10@51.49209,-0.19608": {
+"area": "Earl's Court",
+"city": "London",
+"postcode": "SW5",
+"street": "Nevern Square"
+},
+"council/kensingtonchelsea/oakwood-court-opp-nos-15-30@51.50020,-0.20637": {
+"area": "Royal Borough of Kensington and Chelsea",
+"city": "London"
+},
+"council/kensingtonchelsea/queen-s-gate-gardens-o-s-no-39b@51.49544,-0.18050": {
+"area": "South Kensington",
+"city": "London",
+"postcode": "SW7",
+"street": "Queen's Gate Gardens"
+},
+"council/kensingtonchelsea/roland-gardens-opp-j-w-roland-way@51.48881,-0.18055": {
+"area": "Brompton",
+"city": "London",
+"postcode": "SW7",
+"street": "Roland Gardens"
 },
 "council/leeds/11117@53.79520,-1.53474": {
 "area": "Warehouse Hill",
@@ -7544,6 +7971,18 @@
 "city": "East Cowes",
 "postcode": "PO32",
 "street": "Well Road"
+},
+"node/14484300420@52.61784,1.21788": {
+"area": "Colney",
+"city": "South Norfolk",
+"postcode": "NR4",
+"street": "Colney Woodland Walk"
+},
+"node/14497280767@52.05175,-2.71837": {
+"area": "Portfields",
+"city": "Hereford",
+"postcode": "HR2",
+"street": "St Martin's Street"
 },
 "node/1458124761@52.48249,-1.89907": {
 "area": "Jewellery Quarter",
@@ -19247,6 +19686,12 @@
 "city": "Hove",
 "postcode": "BN3",
 "street": "Worcester Villas"
+},
+"way/1591469896@53.69217,-1.63229": {
+"area": "Eightlands",
+"city": "Kirklees",
+"postcode": "WF13",
+"street": "Wellington Road"
 },
 "way/168875609@55.94247,-3.06702": {
 "area": "East Lothian"
