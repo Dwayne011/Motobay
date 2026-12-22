@@ -1,5 +1,5 @@
 {
- "about": "Motorcycle bays from councils, merged into uk-bays.json by scripts/fetch_uk_bays.py. A bay OpenStreetMap already has (within 25 m) keeps its OpenStreetMap id and position and takes the council's details; the rest are added. Hillingdon and Bromley positions (and Enfield's, which the council gave as approximate coordinates) were placed from descriptions using OpenStreetMap addresses and junctions ('approximate' marks those placed from a nearby address); Islington and Camden supplied coordinates. Fee defaults to 'free', marked unconfirmed unless the source's feeConfirmed is true. 'note' says where to look; 'rules' says when it is charged and how to pay. 'charged' is the same charging hours for the app to reason with: 'always', or day ranges (1 = Monday) with 24-hour times, e.g. '1-5 08:30-18:30;6 08:30-13:30'. Match-day and bank-holiday differences are not in it. 'areas' applies a council's statement about every bay in its area (a GeoJSON boundary file in data/) to the OpenStreetMap bays inside it whose price is unknown; 'exceptCovered' leaves covered bays alone, as they may be in private car parks.",
+ "about": "Motorcycle bays from councils, merged into uk-bays.json by scripts/fetch_uk_bays.py. A bay OpenStreetMap already has (within 25 m) keeps its OpenStreetMap id and position and takes the council's details; the rest are added. Hillingdon and Bromley positions (and Enfield's, which the council gave as approximate coordinates) were placed from descriptions using OpenStreetMap addresses and junctions ('approximate' marks those placed from a nearby address); Islington, Camden and Hackney supplied coordinates (Hackney's in British National Grid, converted with scripts/bng.py); Kingston gave streets only, so its bays are placed only where OpenStreetMap has a single bay on that street. Fee defaults to 'free', marked unconfirmed unless the source's feeConfirmed is true. 'note' says where to look; 'rules' says when it is charged and how to pay. 'charged' is the same charging hours for the app to reason with: 'always', or day ranges (1 = Monday) with 24-hour times, e.g. '1-5 08:30-18:30;6 08:30-13:30'. Match-day and bank-holiday differences are not in it. 'areas' applies a council's statement about every bay in its area (a GeoJSON boundary file in data/) to the OpenStreetMap bays inside it whose price is unknown; 'exceptCovered' leaves covered bays alone, as they may be in private car parks.",
  "sources": {
   "hillingdon": {
    "name": "Hillingdon Council traffic orders (FOI 06397)",
@@ -40,12 +40,43 @@
    "name": "Barnet Council parking bay records (FOI 19081612)",
    "feeConfirmed": true,
    "confirmation": "Barnet Council's response to FOI 19081612 (November 2026): a list of motorcycle parking places with street, location, side of road, length and restriction, each marked 'Free of Charge: YES'. No coordinates were given, so positions were placed from OpenStreetMap house numbers ('approximate' where the exact house isn't mapped). Its 'No of spaces' column is the length divided by 5, an estimate, so it isn't used. Varley Parade service road appears five times with identical details and is added once."
+  },
+  "hackney": {
+   "name": "Hackney Council parking order records (FOI response, December 2026)",
+   "confirmation": "Hackney Council's FOI response: its parking order records for 'Other bays', with street, side of road, length, controlled zone hours and position (British National Grid, converted here). The 75 current 'Solo Motorcycles Only' bays are used; a bay made by an experimental order and later a permanent one at the same place is added once. Its 'no_of_spaces' counts car-length spaces (a 48 m bay has 10), not motorcycles, so it isn't used. The records don't say whether motorcycles pay, so the price is left unknown."
+  },
+  "kingston": {
+   "name": "Kingston Council parking restrictions (FOI K8320)",
+   "feeConfirmed": true,
+   "confirmation": "Royal Borough of Kingston upon Thames FOI K8320 (December 2026): its parking restrictions by zone and street. All 16 motorcycle bays are 'Free Solo Motorcycle', operating at any time. No positions were given, so a bay is placed only where OpenStreetMap has exactly one motorcycle bay on that street in the same area; the others are listed as unplaced."
+  },
+  "lambeth": {
+   "name": "Lambeth Council (FOI IRN51875172)",
+   "feeConfirmed": true,
+   "confirmation": "Lambeth Council's response to FOI IRN51875172 (8 December 2026): 'none of Lambeth's dedicated motorcycle bays are paid-for bays. Parking in dedicated motorcycle bays is free of charge.'"
+  },
+  "walthamforest": {
+   "name": "Waltham Forest Council (FOI16180830)",
+   "feeConfirmed": true,
+   "confirmation": "Waltham Forest Council's response to FOI16180830 (1 December 2026): 'None of our motorcycle bays require payment. Whether it is on street or in an estate.'"
   }
  },
  "areas": [
   {
    "source": "cityoflondon",
    "boundary": "city-of-london.geojson",
+   "fee": "free",
+   "exceptCovered": true
+  },
+  {
+   "source": "lambeth",
+   "boundary": "lambeth.geojson",
+   "fee": "free",
+   "exceptCovered": true
+  },
+  {
+   "source": "walthamforest",
+   "boundary": "waltham-forest.geojson",
    "fee": "free",
    "exceptCovered": true
   }
@@ -6932,6 +6963,766 @@
    "lengthMetres": 17.2,
    "fee": "free",
    "approximate": true
+  },
+  {
+   "id": "council/hackney/alconbury-road-25363583",
+   "source": "hackney",
+   "lat": 51.562367,
+   "lon": -0.06565,
+   "street": "Alconbury Road",
+   "fee": "unknown",
+   "note": "South side of Alconbury Road. In controlled zone R (Mon–Fri 7am–11am). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.0
+  },
+  {
+   "id": "council/hackney/amhurst-road-25371548",
+   "source": "hackney",
+   "lat": 51.556732,
+   "lon": -0.074102,
+   "street": "Amhurst Road",
+   "fee": "unknown",
+   "note": "North side of Amhurst Road. In controlled zone E (Mon–Fri 8.30am–6.30pm and Sat 8.30am–1.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.0
+  },
+  {
+   "id": "council/hackney/andrews-road-25371565",
+   "source": "hackney",
+   "lat": 51.534585,
+   "lon": -0.060454,
+   "street": "Andrews Road",
+   "fee": "unknown",
+   "note": "North-east side of Andrews Road. In controlled zone J (Mon–Sat 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 4.2
+  },
+  {
+   "id": "council/hackney/baches-street-25324137",
+   "source": "hackney",
+   "lat": 51.527653,
+   "lon": -0.085789,
+   "street": "Baches Street",
+   "fee": "unknown",
+   "note": "In controlled zone A (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.0
+  },
+  {
+   "id": "council/hackney/barbauld-road-25371555",
+   "source": "hackney",
+   "lat": 51.557811,
+   "lon": -0.08183,
+   "street": "Barbauld Road",
+   "fee": "unknown",
+   "note": "South side of Barbauld Road. In controlled zone M (Mon–Fri 8.30am–6.30pm and Sat 8.30am–1.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.0
+  },
+  {
+   "id": "council/hackney/barnabas-road-25371554",
+   "source": "hackney",
+   "lat": 51.548108,
+   "lon": -0.042458,
+   "street": "Barnabas Road",
+   "fee": "unknown",
+   "note": "South-west side of Barnabas Road. In controlled zone L (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 4.9
+  },
+  {
+   "id": "council/hackney/blackstock-road-25323716",
+   "source": "hackney",
+   "lat": 51.561336,
+   "lon": -0.099222,
+   "street": "Blackstock Road",
+   "fee": "unknown",
+   "note": "In controlled zone G2 (Mon–Sat 8.30am–6.30pm and Emirates Stadium events). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 8.2
+  },
+  {
+   "id": "council/hackney/broadway-estate-25357233",
+   "source": "hackney",
+   "lat": 51.536176,
+   "lon": -0.061213,
+   "street": "Broadway Estate",
+   "fee": "unknown",
+   "note": "North side of Broadway Estate. In controlled zone J (Mon–Sat 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 3.7
+  },
+  {
+   "id": "council/hackney/brooke-road-25371559",
+   "source": "hackney",
+   "lat": 51.559784,
+   "lon": -0.057369,
+   "street": "Brooke Road",
+   "fee": "unknown",
+   "note": "South side of Brooke Road. In controlled zone S (Mon–Sat 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 4.0
+  },
+  {
+   "id": "council/hackney/burma-court-estate-25111310",
+   "source": "hackney",
+   "lat": 51.556046,
+   "lon": -0.089006,
+   "street": "Burma Court Estate",
+   "fee": "unknown",
+   "note": "In controlled zone M (Mon–Fri 8.30am–6.30pm and Sat 8.30am–1.30pm and Emirates Stadium events). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 3.9
+  },
+  {
+   "id": "council/hackney/buttesland-street-25324117",
+   "source": "hackney",
+   "lat": 51.528619,
+   "lon": -0.084001,
+   "street": "Buttesland Street",
+   "fee": "unknown",
+   "note": "In controlled zone A (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.5
+  },
+  {
+   "id": "council/hackney/calvert-avenue-25371545",
+   "source": "hackney",
+   "lat": 51.526481,
+   "lon": -0.077815,
+   "street": "Calvert Avenue",
+   "fee": "unknown",
+   "note": "North side of Calvert Avenue. In controlled zone B (Mon–Sat 8.30am–midnight). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 4.2
+  },
+  {
+   "id": "council/hackney/clarence-road-25361825",
+   "source": "hackney",
+   "lat": 51.555669,
+   "lon": -0.056084,
+   "street": "Clarence Road",
+   "fee": "unknown",
+   "note": "West side of Clarence Road. In controlled zone S (Mon–Sat 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.0
+  },
+  {
+   "id": "council/hackney/clere-street-25323710",
+   "source": "hackney",
+   "lat": 51.523936,
+   "lon": -0.08501,
+   "street": "Clere Street",
+   "fee": "unknown",
+   "note": "In controlled zone B (Mon–Fri 8.30am–6.30pm and Sat 8.30am–1.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 11.2
+  },
+  {
+   "id": "council/hackney/clifden-road-25371556",
+   "source": "hackney",
+   "lat": 51.551985,
+   "lon": -0.044368,
+   "street": "Clifden Road",
+   "fee": "unknown",
+   "note": "North side of Clifden Road. In controlled zone N (Mon–Fri 7.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 4.5
+  },
+  {
+   "id": "council/hackney/clifton-street-25323693",
+   "source": "hackney",
+   "lat": 51.521083,
+   "lon": -0.083543,
+   "street": "Clifton Street",
+   "fee": "unknown",
+   "note": "In controlled zone B (Mon–Fri 8.30am–6.30pm and Sat 8.30am–1.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 9.0
+  },
+  {
+   "id": "council/hackney/clifton-street-25324130",
+   "source": "hackney",
+   "lat": 51.521763,
+   "lon": -0.08338,
+   "street": "Clifton Street",
+   "fee": "unknown",
+   "note": "In controlled zone B (Mon–Fri 8.30am–6.30pm and Sat 8.30am–1.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 47.9
+  },
+  {
+   "id": "council/hackney/colvestone-crescent-25114287",
+   "source": "hackney",
+   "lat": 51.548942,
+   "lon": -0.072972,
+   "street": "Colvestone Crescent",
+   "fee": "unknown",
+   "note": "In controlled zone C (Mon–Sat 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 3.4
+  },
+  {
+   "id": "council/hackney/colville-estate-25357240",
+   "source": "hackney",
+   "lat": 51.537063,
+   "lon": -0.086368,
+   "street": "Colville Estate",
+   "fee": "unknown",
+   "note": "In controlled zone F (Mon–Fri 8.30am–6.30pm and Sat 8.30am–1.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.1
+  },
+  {
+   "id": "council/hackney/defoe-road-25371563",
+   "source": "hackney",
+   "lat": 51.562001,
+   "lon": -0.078992,
+   "street": "Defoe Road",
+   "fee": "unknown",
+   "note": "In controlled zone E (Mon–Fri 8.30am–6.30pm and Sat 8.30am–1.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.0
+  },
+  {
+   "id": "council/hackney/downham-road-25324118",
+   "source": "hackney",
+   "lat": 51.53904,
+   "lon": -0.078167,
+   "street": "Downham Road",
+   "fee": "unknown",
+   "note": "In controlled zone H (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.7
+  },
+  {
+   "id": "council/hackney/drysdale-street-25357207",
+   "source": "hackney",
+   "lat": 51.528009,
+   "lon": -0.078576,
+   "street": "Drysdale Street",
+   "fee": "unknown",
+   "note": "North side of Drysdale Street. In controlled zone B (Mon–Sat 8.30am–midnight). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 4.3
+  },
+  {
+   "id": "council/hackney/drysdale-street-25360079",
+   "source": "hackney",
+   "lat": 51.528026,
+   "lon": -0.078864,
+   "street": "Drysdale Street",
+   "fee": "unknown",
+   "note": "In controlled zone B (Mon–Sat 8.30am–midnight). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.8
+  },
+  {
+   "id": "council/hackney/dunston-street-25371552",
+   "source": "hackney",
+   "lat": 51.537201,
+   "lon": -0.07542,
+   "street": "Dunston Street",
+   "fee": "unknown",
+   "note": "In controlled zone J (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.4
+  },
+  {
+   "id": "council/hackney/dysart-street-25323704",
+   "source": "hackney",
+   "lat": 51.521667,
+   "lon": -0.08428,
+   "street": "Dysart Street",
+   "fee": "unknown",
+   "note": "In controlled zone B (Mon–Fri 8.30am–6.30pm and Sat 8.30am–1.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 39.8
+  },
+  {
+   "id": "council/hackney/eagle-wharf-road-25324119",
+   "source": "hackney",
+   "lat": 51.534729,
+   "lon": -0.090391,
+   "street": "Eagle Wharf Road",
+   "fee": "unknown",
+   "note": "In controlled zone A (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 6.5
+  },
+  {
+   "id": "council/hackney/evelyn-walk-25324129",
+   "source": "hackney",
+   "lat": 51.531209,
+   "lon": -0.087891,
+   "street": "Evelyn Walk",
+   "fee": "unknown",
+   "note": "In controlled zone A (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 7.0
+  },
+  {
+   "id": "council/hackney/garden-walk-25357209",
+   "source": "hackney",
+   "lat": 51.525557,
+   "lon": -0.081882,
+   "street": "Garden Walk",
+   "fee": "unknown",
+   "note": "East side of Garden Walk. In controlled zone B (Mon–Sat 8.30am–midnight). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.2
+  },
+  {
+   "id": "council/hackney/garden-walk-25357211",
+   "source": "hackney",
+   "lat": 51.52578,
+   "lon": -0.081925,
+   "street": "Garden Walk",
+   "fee": "unknown",
+   "note": "West side of Garden Walk. In controlled zone B (Mon–Sat 8.30am–midnight). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 3.6
+  },
+  {
+   "id": "council/hackney/glyn-road-25366698",
+   "source": "hackney",
+   "lat": 51.549075,
+   "lon": -0.039888,
+   "street": "Glyn Road",
+   "fee": "unknown",
+   "note": "In controlled zone N (Mon–Fri 7.30am–6.30pm and QEOP Stadium events). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 3.7
+  },
+  {
+   "id": "council/hackney/gunton-road-25371562",
+   "source": "hackney",
+   "lat": 51.56116,
+   "lon": -0.056855,
+   "street": "Gunton Road",
+   "fee": "unknown",
+   "note": "South side of Gunton Road. In controlled zone U (Mon–Sat 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.0
+  },
+  {
+   "id": "council/hackney/haberdasher-street-25324128",
+   "source": "hackney",
+   "lat": 51.529246,
+   "lon": -0.083916,
+   "street": "Haberdasher Street",
+   "fee": "unknown",
+   "note": "In controlled zone A (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 8.1
+  },
+  {
+   "id": "council/hackney/hill-court-estate-25368242",
+   "source": "hackney",
+   "lat": 51.567097,
+   "lon": -0.081704,
+   "street": "Hill Court Estate",
+   "fee": "unknown",
+   "note": "In controlled zone W (Mon–Fri 10am–12pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 6.6
+  },
+  {
+   "id": "council/hackney/hoxton-square-25357215",
+   "source": "hackney",
+   "lat": 51.528052,
+   "lon": -0.080981,
+   "street": "Hoxton Square",
+   "fee": "unknown",
+   "note": "South-east side of Hoxton Square. In controlled zone B (Mon–Sat 8.30am–midnight). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 12.9
+  },
+  {
+   "id": "council/hackney/hoxton-square-25357218",
+   "source": "hackney",
+   "lat": 51.527396,
+   "lon": -0.081545,
+   "street": "Hoxton Square",
+   "fee": "unknown",
+   "note": "North-east side of Hoxton Square. In controlled zone B (Mon–Sat 8.30am–midnight). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 6.2
+  },
+  {
+   "id": "council/hackney/hoxton-square-25357219",
+   "source": "hackney",
+   "lat": 51.527396,
+   "lon": -0.080956,
+   "street": "Hoxton Square",
+   "fee": "unknown",
+   "note": "North-west side of Hoxton Square. In controlled zone B (Mon–Sat 8.30am–midnight). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.4
+  },
+  {
+   "id": "council/hackney/hoxton-square-25357220",
+   "source": "hackney",
+   "lat": 51.528044,
+   "lon": -0.081517,
+   "street": "Hoxton Square",
+   "fee": "unknown",
+   "note": "South-east side of Hoxton Square. In controlled zone B (Mon–Sat 8.30am–midnight). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 14.2
+  },
+  {
+   "id": "council/hackney/hoxton-street-25323727",
+   "source": "hackney",
+   "lat": 51.534295,
+   "lon": -0.080402,
+   "street": "Hoxton Street",
+   "fee": "unknown",
+   "note": "In controlled zone F (Mon–Fri 8.30am–6.30pm and Sat 8.30am–1.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 12.1
+  },
+  {
+   "id": "council/hackney/hoxton-street-25323728",
+   "source": "hackney",
+   "lat": 51.530114,
+   "lon": -0.080302,
+   "street": "Hoxton Street",
+   "fee": "unknown",
+   "note": "In controlled zone F (Mon–Fri 8.30am–6.30pm and Sat 8.30am–1.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 7.3
+  },
+  {
+   "id": "council/hackney/hoxton-street-25362636",
+   "source": "hackney",
+   "lat": 51.533708,
+   "lon": -0.080095,
+   "street": "Hoxton Street",
+   "fee": "unknown",
+   "note": "East side of Hoxton Street. In controlled zone F (Mon–Fri 8.30am–6.30pm and Sat 8.30am–1.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.5
+  },
+  {
+   "id": "council/hackney/joseph-court-estate-25366883",
+   "source": "hackney",
+   "lat": 51.574871,
+   "lon": -0.078919,
+   "street": "Joseph Court Estate",
+   "fee": "unknown",
+   "note": "South side of Joseph Court Estate. In controlled zone W (Mon–Fri 10am–12pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 14.8
+  },
+  {
+   "id": "council/hackney/kingsland-passage-25323700",
+   "source": "hackney",
+   "lat": 51.546314,
+   "lon": -0.076089,
+   "street": "Kingsland Passage",
+   "fee": "unknown",
+   "note": "In controlled zone C (Mon–Sat 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 6.4
+  },
+  {
+   "id": "council/hackney/kingsland-road-25323714",
+   "source": "hackney",
+   "lat": 51.542951,
+   "lon": -0.076096,
+   "street": "Kingsland Road",
+   "fee": "unknown",
+   "note": "In controlled zone C (Mon–Sat 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.5
+  },
+  {
+   "id": "council/hackney/lauriston-road-25371557",
+   "source": "hackney",
+   "lat": 51.536783,
+   "lon": -0.044212,
+   "street": "Lauriston Road",
+   "fee": "unknown",
+   "note": "North side of Lauriston Road. In controlled zone P (Mon–Fri 10am–12pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.0
+  },
+  {
+   "id": "council/hackney/lordship-park-25371550",
+   "source": "hackney",
+   "lat": 51.564043,
+   "lon": -0.091795,
+   "street": "Lordship Park",
+   "fee": "unknown",
+   "note": "South-east side of Lordship Park. In controlled zone G (Mon–Fri 8.30am–6.30pm and Emirates Stadium events). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 4.8
+  },
+  {
+   "id": "council/hackney/marlborough-avenue-25357227",
+   "source": "hackney",
+   "lat": 51.535976,
+   "lon": -0.067258,
+   "street": "Marlborough Avenue",
+   "fee": "unknown",
+   "note": "West side of Marlborough Avenue. In controlled zone J (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 3.6
+  },
+  {
+   "id": "council/hackney/mentmore-terrace-25371551",
+   "source": "hackney",
+   "lat": 51.54003,
+   "lon": -0.057798,
+   "street": "Mentmore Terrace",
+   "fee": "unknown",
+   "note": "East side of Mentmore Terrace. In controlled zone J (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 4.5
+  },
+  {
+   "id": "council/hackney/micawber-street-25323721",
+   "source": "hackney",
+   "lat": 51.530097,
+   "lon": -0.094173,
+   "street": "Micawber Street",
+   "fee": "unknown",
+   "note": "In controlled zone A (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 6.9
+  },
+  {
+   "id": "council/hackney/nisbet-house-25359805",
+   "source": "hackney",
+   "lat": 51.548232,
+   "lon": -0.041771,
+   "street": "Nisbet House",
+   "fee": "unknown",
+   "note": "In controlled zone L (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 3.8
+  },
+  {
+   "id": "council/hackney/paul-street-25323696",
+   "source": "hackney",
+   "lat": 51.524381,
+   "lon": -0.084171,
+   "street": "Paul Street",
+   "fee": "unknown",
+   "note": "In controlled zone B (Mon–Fri 8.30am–6.30pm and Sat 8.30am–1.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 10.0
+  },
+  {
+   "id": "council/hackney/poole-road-25371558",
+   "source": "hackney",
+   "lat": 51.544168,
+   "lon": -0.046242,
+   "street": "Poole Road",
+   "fee": "unknown",
+   "note": "North-east side of Poole Road. In controlled zone Q (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 4.9
+  },
+  {
+   "id": "council/hackney/provost-street-25323719",
+   "source": "hackney",
+   "lat": 51.529096,
+   "lon": -0.088669,
+   "street": "Provost Street",
+   "fee": "unknown",
+   "note": "In controlled zone A (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 6.1
+  },
+  {
+   "id": "council/hackney/ravensdale-road-25371561",
+   "source": "hackney",
+   "lat": 51.574802,
+   "lon": -0.071845,
+   "street": "Ravensdale Road",
+   "fee": "unknown",
+   "note": "South side of Ravensdale Road. In controlled zone Y (Mon–Fri 10am–12pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 7.5
+  },
+  {
+   "id": "council/hackney/reading-lane-25372869",
+   "source": "hackney",
+   "lat": 51.544643,
+   "lon": -0.057048,
+   "street": "Reading Lane",
+   "fee": "unknown",
+   "note": "South side of Reading Lane. In controlled zone D (Mon–Sat 8.30am–11pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.0
+  },
+  {
+   "id": "council/hackney/redchurch-street-25357223",
+   "source": "hackney",
+   "lat": 51.524305,
+   "lon": -0.076091,
+   "street": "Redchurch Street",
+   "fee": "unknown",
+   "note": "South side of Redchurch Street. In controlled zone B (Mon–Sat 8.30am–midnight). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 6.3
+  },
+  {
+   "id": "council/hackney/redchurch-street-25357224",
+   "source": "hackney",
+   "lat": 51.524294,
+   "lon": -0.076291,
+   "street": "Redchurch Street",
+   "fee": "unknown",
+   "note": "South side of Redchurch Street. In controlled zone B (Mon–Sat 8.30am–midnight). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.3
+  },
+  {
+   "id": "council/hackney/scrutton-street-25323690",
+   "source": "hackney",
+   "lat": 51.523485,
+   "lon": -0.080821,
+   "street": "Scrutton Street",
+   "fee": "unknown",
+   "note": "In controlled zone B (Mon–Fri 8.30am–6.30pm and Sat 8.30am–1.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 7.5
+  },
+  {
+   "id": "council/hackney/sherry-s-wharf-estate-25357239",
+   "source": "hackney",
+   "lat": 51.552326,
+   "lon": -0.031832,
+   "street": "Sherry's Wharf Estate",
+   "fee": "unknown",
+   "note": "South-east side of Sherry's Wharf Estate. In controlled zone N (Mon–Fri 7.30am–6.30pm and QEOP Stadium events). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 4.0
+  },
+  {
+   "id": "council/hackney/somerfield-road-25323717",
+   "source": "hackney",
+   "lat": 51.563462,
+   "lon": -0.102033,
+   "street": "Somerfield Road",
+   "fee": "unknown",
+   "note": "In controlled zone G2 (Mon–Sat 8.30am–6.30pm and Emirates Stadium events). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 8.1
+  },
+  {
+   "id": "council/hackney/st-marks-rise-25323711",
+   "source": "hackney",
+   "lat": 51.549208,
+   "lon": -0.070952,
+   "street": "St Marks Rise",
+   "fee": "unknown",
+   "note": "In controlled zone C (Mon–Sat 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.0
+  },
+  {
+   "id": "council/hackney/stamford-road-25323707",
+   "source": "hackney",
+   "lat": 51.544746,
+   "lon": -0.076357,
+   "street": "Stamford Road",
+   "fee": "unknown",
+   "note": "In controlled zone H (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 10.0
+  },
+  {
+   "id": "council/hackney/tottenham-road-25323706",
+   "source": "hackney",
+   "lat": 51.545077,
+   "lon": -0.076248,
+   "street": "Tottenham Road",
+   "fee": "unknown",
+   "note": "In controlled zone H (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 10.3
+  },
+  {
+   "id": "council/hackney/tyssen-road-25371549",
+   "source": "hackney",
+   "lat": 51.559295,
+   "lon": -0.073825,
+   "street": "Tyssen Road",
+   "fee": "unknown",
+   "note": "In controlled zone E (Mon–Sat 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.4
+  },
+  {
+   "id": "council/hackney/wallis-road-25371553",
+   "source": "hackney",
+   "lat": 51.544343,
+   "lon": -0.024628,
+   "street": "Wallis Road",
+   "fee": "unknown",
+   "note": "South side of Wallis Road. In controlled zone K (Mon–Fri 8.30am–6.30pm and QEOP Stadium events). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 4.5
+  },
+  {
+   "id": "council/hackney/warburton-estate-25357236",
+   "source": "hackney",
+   "lat": 51.538815,
+   "lon": -0.05892,
+   "street": "Warburton Estate",
+   "fee": "unknown",
+   "note": "South side of Warburton Estate. In controlled zone J (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 4.2
+  },
+  {
+   "id": "council/hackney/well-street-25371547",
+   "source": "hackney",
+   "lat": 51.54008,
+   "lon": -0.053912,
+   "street": "Well Street",
+   "fee": "unknown",
+   "note": "South side of Well Street. In controlled zone D (Mon–Sat 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.0
+  },
+  {
+   "id": "council/hackney/west-bank-25371560",
+   "source": "hackney",
+   "lat": 51.570777,
+   "lon": -0.078786,
+   "street": "West Bank",
+   "fee": "unknown",
+   "note": "West side of West Bank. In controlled zone W (Mon–Fri 10am–12pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 4.7
+  },
+  {
+   "id": "council/hackney/westland-place-25323720",
+   "source": "hackney",
+   "lat": 51.528622,
+   "lon": -0.090209,
+   "street": "Westland Place",
+   "fee": "unknown",
+   "note": "In controlled zone A (Mon–Fri 8.30am–6.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 6.6
+  },
+  {
+   "id": "council/hackney/willow-street-25323692",
+   "source": "hackney",
+   "lat": 51.52524,
+   "lon": -0.08327,
+   "street": "Willow Street",
+   "fee": "unknown",
+   "note": "In controlled zone B (Mon–Fri 8.30am–6.30pm and Sat 8.30am–1.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 9.3
+  },
+  {
+   "id": "council/hackney/wilson-street-25323687",
+   "source": "hackney",
+   "lat": 51.52087,
+   "lon": -0.084969,
+   "street": "Wilson Street",
+   "fee": "unknown",
+   "note": "In controlled zone B (Mon–Fri 8.30am–6.30pm and Sat 8.30am–1.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 12.2
+  },
+  {
+   "id": "council/hackney/wilson-street-25323688",
+   "source": "hackney",
+   "lat": 51.52116,
+   "lon": -0.08486,
+   "street": "Wilson Street",
+   "fee": "unknown",
+   "note": "In controlled zone B (Mon–Fri 8.30am–6.30pm and Sat 8.30am–1.30pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 62.5
+  },
+  {
+   "id": "council/hackney/windus-road-25371564",
+   "source": "hackney",
+   "lat": 51.566201,
+   "lon": -0.072608,
+   "street": "Windus Road",
+   "fee": "unknown",
+   "note": "South side of Windus Road. In controlled zone T (Mon–Fri 10am–12pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 4.0
+  },
+  {
+   "id": "council/hackney/woodberry-down-25371566",
+   "source": "hackney",
+   "lat": 51.570922,
+   "lon": -0.094527,
+   "street": "Woodberry Down",
+   "fee": "unknown",
+   "note": "North side of Woodberry Down. In controlled zone G (Mon–Fri 8.30am–6.30pm and Emirates Stadium events). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 5.1
+  },
+  {
+   "id": "council/hackney/wrens-park-estate-25357230",
+   "source": "hackney",
+   "lat": 51.565005,
+   "lon": -0.056589,
+   "street": "Wrens Park Estate",
+   "fee": "unknown",
+   "note": "South side of Wrens Park Estate. In controlled zone U (Mon–Fri 10am–12pm). Hackney's records don't say whether motorcycles pay here.",
+   "lengthMetres": 7.8
+  },
+  {
+   "id": "council/kingston/victoria-road-7f824734",
+   "source": "kingston",
+   "lat": 51.391732,
+   "lon": -0.307827,
+   "street": "Victoria Road",
+   "fee": "free",
+   "openingHours": "Any time",
+   "note": "Free solo motorcycle bay, controlled zone S (Central area). Kingston gave the street only; this is the one bay OpenStreetMap has on it."
+  },
+  {
+   "id": "council/kingston/st-james-road-0907d646",
+   "source": "kingston",
+   "lat": 51.407717,
+   "lon": -0.304877,
+   "street": "St James Road",
+   "fee": "free",
+   "openingHours": "Any time",
+   "note": "Free solo motorcycle bay, controlled zone A/A1 Town Centre. Kingston gave the street only; this is the one bay OpenStreetMap has on it."
   }
  ],
  "unplaced": [
@@ -6959,6 +7750,76 @@
    "source": "bromley",
    "description": "Hayes Street, Hayes",
    "why": "The council gives only the street name, and the street is too long to place a pin from that."
+  },
+  {
+   "source": "kingston",
+   "description": "Brighton Road, controlled zone S (Central area): free solo motorcycle bay, any time.",
+   "why": "Kingston gave the street name only, and OpenStreetMap has no single motorcycle bay on that street to match it to."
+  },
+  {
+   "source": "kingston",
+   "description": "Victoria Road, controlled zone S (Central area): free solo motorcycle bay, any time, 1 space(s).",
+   "why": "Kingston gave the street name only, and OpenStreetMap has no single motorcycle bay on that street to match it to."
+  },
+  {
+   "source": "kingston",
+   "description": "Kingston Hill, controlled zone H: free solo motorcycle bay, any time.",
+   "why": "Kingston gave the street name only, and OpenStreetMap has no single motorcycle bay on that street to match it to."
+  },
+  {
+   "source": "kingston",
+   "description": "Albert Road, outside the controlled zones: free solo motorcycle bay, any time.",
+   "why": "Kingston gave the street name only, and OpenStreetMap has no single motorcycle bay on that street to match it to."
+  },
+  {
+   "source": "kingston",
+   "description": "Ewell Road, outside the controlled zones: free solo motorcycle bay, any time.",
+   "why": "Kingston gave the street name only, and OpenStreetMap has no single motorcycle bay on that street to match it to."
+  },
+  {
+   "source": "kingston",
+   "description": "High Street, outside the controlled zones: free solo motorcycle bay, any time, 2 space(s).",
+   "why": "Kingston gave the street name only, and OpenStreetMap has no single motorcycle bay on that street to match it to."
+  },
+  {
+   "source": "kingston",
+   "description": "Wood Street, controlled zone A/A1 Town Centre: free solo motorcycle bay, any time.",
+   "why": "Kingston gave the street name only, and OpenStreetMap has no single motorcycle bay on that street to match it to."
+  },
+  {
+   "source": "kingston",
+   "description": "Thames Side, controlled zone A/A1 Town Centre: free solo motorcycle bay, any time.",
+   "why": "Kingston gave the street name only, and OpenStreetMap has no single motorcycle bay on that street to match it to."
+  },
+  {
+   "source": "kingston",
+   "description": "Weston Park, controlled zone A/A1 Town Centre: free solo motorcycle bay, any time.",
+   "why": "Kingston gave the street name only, and OpenStreetMap has no single motorcycle bay on that street to match it to."
+  },
+  {
+   "source": "kingston",
+   "description": "Thames Side, controlled zone A/A1 Town Centre: free solo motorcycle bay, any time.",
+   "why": "Kingston gave the street name only, and OpenStreetMap has no single motorcycle bay on that street to match it to."
+  },
+  {
+   "source": "kingston",
+   "description": "Old London Road, controlled zone A/A1 Town Centre: free solo motorcycle bay, any time.",
+   "why": "Kingston gave the street name only, and OpenStreetMap has no single motorcycle bay on that street to match it to."
+  },
+  {
+   "source": "kingston",
+   "description": "Dolphin Street, controlled zone A/A1 Town Centre: free solo motorcycle bay, any time.",
+   "why": "Kingston gave the street name only, and OpenStreetMap has no single motorcycle bay on that street to match it to."
+  },
+  {
+   "source": "kingston",
+   "description": "Wood Street, controlled zone A/A1 Town Centre: free solo motorcycle bay, any time.",
+   "why": "Kingston gave the street name only, and OpenStreetMap has no single motorcycle bay on that street to match it to."
+  },
+  {
+   "source": "kingston",
+   "description": "Weston Park, controlled zone A/A1 Town Centre: free solo motorcycle bay, any time.",
+   "why": "Kingston gave the street name only, and OpenStreetMap has no single motorcycle bay on that street to match it to."
   }
  ]
 }

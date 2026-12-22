@@ -25,7 +25,7 @@ MotoBays shows motorcycle parking bays across the UK on one map, so you can find
 
 FIND A BAY
 • Thousands of motorcycle bays from OpenStreetMap, across the whole UK
-• Council details for Camden, Islington, Hillingdon, Bromley, Enfield and Barnet, and free bays across the City of London: prices, charging hours, number of spaces and where exactly the bay is
+• Council details for Camden, Islington, Hackney, Hillingdon, Bromley, Enfield, Barnet and Kingston, and free bays across Lambeth and the City of London: prices, charging hours, number of spaces and where exactly the bay is
 • Filter by Free, Paid or Unknown, or show only covered bays
 • Search any town, street or postcode, and see the nearest bays with walking time
 • Fuel prices: the cheapest unleaded and super unleaded near you
