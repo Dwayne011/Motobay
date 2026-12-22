@@ -56,9 +56,11 @@ class ParkingTest {
         assertEquals(ParkingPlan.AlwaysCharged, paid.copy(charged = "always").parkedHere(tue(7, 0)).plan(tue(7, 0)))
     }
 
-    @Test fun `the RingGo location code comes from the council's rules`() {
+    @Test fun `the payment provider and location code come from the council's rules`() {
         val islington = paid.copy(rules = "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. Pay by RingGo, location 54137. Controlled zone Q.")
         assertEquals(Payment("RingGo", "54137"), islington.payment)
+        val kensington = paid.copy(rules = "Paid Mon–Sat 8.30am–6.30pm; free outside those hours. Pay by PayByPhone, location 98347.")
+        assertEquals(Payment("PayByPhone", "98347"), kensington.payment)
         assertNull(paid.copy(rules = "Paid at all times.").payment)
         assertNull(paid.payment)
     }

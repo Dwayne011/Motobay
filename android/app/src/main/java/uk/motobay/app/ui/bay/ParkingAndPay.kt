@@ -140,7 +140,7 @@ fun ParkedCard(parked: Parked, palette: AuroraPalette, onOpen: (() -> Unit)?) {
 }
 
 /**
- * "Pay with RingGo" and the location code from the council's data. Copies the code and
+ * "Pay with RingGo" (or PayByPhone) and the location code from the council's data. Copies the code and
  * opens the provider's app (or its website). Councils warn of fake QR codes on signs,
  * so this only ever opens the provider's own app or site.
  */
@@ -165,9 +165,10 @@ private fun copyText(context: Context, label: String, text: String) {
     context.getSystemService(ClipboardManager::class.java).setPrimaryClip(ClipData.newPlainText(label, text))
 }
 
-/** Provider to (Android package, website). Only RingGo so far: every council in the data uses it. */
+/** Provider to (Android package, website), for every provider named in the council data. */
 private val PROVIDERS = mapOf(
     "RingGo" to ("co.uk.ringgo.android" to "https://myringgo.co.uk/"),
+    "PayByPhone" to ("com.paybyphone" to "https://www.paybyphone.co.uk/"),
 )
 
 private fun openProvider(context: Context, provider: String) {

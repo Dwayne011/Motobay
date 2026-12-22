@@ -104,7 +104,8 @@
         <intent>
             <action android:name="android.media.action.IMAGE_CAPTURE" />
         </intent>
-        <!-- "Pay with RingGo" opens the RingGo app when it's installed, otherwise its website. -->
+        <!-- "Pay with RingGo" / "Pay with PayByPhone" open the provider's app when it's installed, otherwise its website. -->
         <package android:name="co.uk.ringgo.android" />
+        <package android:name="com.paybyphone" />
     </queries>
 </manifest>
