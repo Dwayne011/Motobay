@@ -14,7 +14,7 @@
   "islington": {
    "name": "Islington Council motorcycle bay list (FOI 8652875)",
    "feeConfirmed": true,
-   "confirmation": "Islington Council's response to FOI 8652875 (November 2026): a list of solo motorcycle bays with coordinates, spaces, parking times, charged times, RingGo location and controlled zone."
+   "confirmation": "Islington Council's response to FOI 8652875 (November 2026): a list of solo motorcycle bays with coordinates, spaces, parking times, charged times, RingGo location, controlled zone and tariff (£1.15 a day, £0.57 for electric motorcycles, for every bay)."
   },
   "camden": {
    "name": "Camden Council Parking Bays open data (Open Government Licence v3.0)",
@@ -302,7 +302,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat–Sun Noon–4.30pm. Pay by RingGo, location 54137. Controlled zone Q.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat–Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54137. Controlled zone Q.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -314,7 +314,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54155. Controlled zone TW.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54155. Controlled zone TW.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -326,7 +326,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54120. Controlled zone L.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54120. Controlled zone L.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -338,7 +338,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. Pay by RingGo, location 54177. Controlled zone W.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54177. Controlled zone W.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -350,7 +350,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54097. Controlled zone F.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54097. Controlled zone F.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -362,7 +362,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54110. Controlled zone HE.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54110. Controlled zone HE.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -374,7 +374,7 @@
    "fee": "paid",
    "capacity": 4,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. On match days: Mon–Fri 10am–8.30pm Sat–Sun Noon–4.30pm. Pay by RingGo, location 54104. Controlled zone G.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. On match days: Mon–Fri 10am–8.30pm Sat–Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54104. Controlled zone G.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -386,7 +386,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54098. Controlled zone F.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54098. Controlled zone F.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -398,7 +398,7 @@
    "fee": "paid",
    "capacity": 13,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54000. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54000. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -410,7 +410,7 @@
    "fee": "paid",
    "capacity": 13,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat at any time; free outside those hours. Pay by RingGo, location 54048. Controlled zone C.",
+   "rules": "Paid Mon–Sat at any time; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54048. Controlled zone C.",
    "charged": "1-6 00:00-24:00"
   },
   {
@@ -422,7 +422,7 @@
    "fee": "paid",
    "capacity": 9,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54030. Controlled zone B.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54030. Controlled zone B.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -434,7 +434,7 @@
    "fee": "paid",
    "capacity": 19,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat at any time; free outside those hours. Pay by RingGo, location 54049. Controlled zone C.",
+   "rules": "Paid Mon–Sat at any time; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54049. Controlled zone C.",
    "charged": "1-6 00:00-24:00"
   },
   {
@@ -446,7 +446,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. Pay by RingGo, location 54178. Controlled zone W.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54178. Controlled zone W.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -458,7 +458,7 @@
    "fee": "paid",
    "capacity": 3,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo. Controlled zone L.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo. Controlled zone L.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -470,7 +470,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54072. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54072. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -482,7 +482,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat at any time; free outside those hours. Pay by RingGo, location 54050. Controlled zone C.",
+   "rules": "Paid Mon–Sat at any time; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54050. Controlled zone C.",
    "charged": "1-6 00:00-24:00"
   },
   {
@@ -494,7 +494,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54091. Controlled zone E (MD).",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54091. Controlled zone E (MD).",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -506,7 +506,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54167. Controlled zone V.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54167. Controlled zone V.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -518,7 +518,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54099. Controlled zone F.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54099. Controlled zone F.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -530,7 +530,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54001. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54001. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -542,7 +542,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54073. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54073. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -554,7 +554,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54187. Controlled zone Y.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54187. Controlled zone Y.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -566,7 +566,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–6.30pm Sun Noon–4.30pm. Pay by RingGo, location 54117. Controlled zone J.",
+   "rules": "Paid Mon–Sat 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–6.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54117. Controlled zone J.",
    "charged": "1-6 08:30-18:30"
   },
   {
@@ -578,7 +578,7 @@
    "fee": "paid",
    "capacity": 41,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat at any time; free outside those hours. Pay by RingGo, location 54051. Controlled zone C.",
+   "rules": "Paid Mon–Sat at any time; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54051. Controlled zone C.",
    "charged": "1-6 00:00-24:00"
   },
   {
@@ -590,7 +590,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54002. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54002. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -602,7 +602,7 @@
    "fee": "paid",
    "capacity": 12,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54127. Controlled zone N.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54127. Controlled zone N.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -614,7 +614,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54074. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54074. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -626,7 +626,7 @@
    "fee": "paid",
    "capacity": 8,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat at any time; free outside those hours. Pay by RingGo, location 54052. Controlled zone C.",
+   "rules": "Paid Mon–Sat at any time; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54052. Controlled zone C.",
    "charged": "1-6 00:00-24:00"
   },
   {
@@ -638,7 +638,7 @@
    "fee": "paid",
    "capacity": 15,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat at any time; free outside those hours. Pay by RingGo, location 54053. Controlled zone C.",
+   "rules": "Paid Mon–Sat at any time; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54053. Controlled zone C.",
    "charged": "1-6 00:00-24:00"
   },
   {
@@ -650,7 +650,7 @@
    "fee": "paid",
    "capacity": 10,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat at any time; free outside those hours. Pay by RingGo, location 54054. Controlled zone C.",
+   "rules": "Paid Mon–Sat at any time; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54054. Controlled zone C.",
    "charged": "1-6 00:00-24:00"
   },
   {
@@ -662,7 +662,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54092. Controlled zone E (MD).",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54092. Controlled zone E (MD).",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -674,7 +674,7 @@
    "fee": "paid",
    "capacity": 10,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54031. Controlled zone B.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54031. Controlled zone B.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -686,7 +686,7 @@
    "fee": "paid",
    "capacity": 12,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54128. Controlled zone N.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54128. Controlled zone N.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -698,7 +698,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54195. Controlled zone Z.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54195. Controlled zone Z.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -710,7 +710,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–Noon; free outside those hours. Pay by RingGo, location 54160. Controlled zone U.",
+   "rules": "Paid Mon–Fri 10am–Noon; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54160. Controlled zone U.",
    "charged": "1-5 10:00-12:00"
   },
   {
@@ -722,7 +722,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54093. Controlled zone E (MD).",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54093. Controlled zone E (MD).",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -734,7 +734,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54188. Controlled zone Y.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54188. Controlled zone Y.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -746,7 +746,7 @@
    "fee": "paid",
    "capacity": 4,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. Pay by RingGo, location 54179. Controlled zone W.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54179. Controlled zone W.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -758,7 +758,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat–Sun Noon–4.30pm. Pay by RingGo, location 54138. Controlled zone Q.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat–Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54138. Controlled zone Q.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -770,7 +770,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. Pay by RingGo, location 54180. Controlled zone W.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54180. Controlled zone W.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -782,7 +782,7 @@
    "fee": "paid",
    "capacity": 12,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–6.30pm Sun Noon–4.30pm. Pay by RingGo, location 54118. Controlled zone J.",
+   "rules": "Paid Mon–Sat 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–6.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54118. Controlled zone J.",
    "charged": "1-6 08:30-18:30"
   },
   {
@@ -794,7 +794,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54129. Controlled zone N.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54129. Controlled zone N.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -806,7 +806,7 @@
    "fee": "paid",
    "capacity": 19,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54003. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54003. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -818,7 +818,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54004. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54004. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -830,7 +830,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54149. Controlled zone T.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54149. Controlled zone T.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -842,7 +842,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54075. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54075. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -854,7 +854,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54032. Controlled zone B.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54032. Controlled zone B.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -866,7 +866,7 @@
    "fee": "paid",
    "capacity": 14,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54033. Controlled zone B.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54033. Controlled zone B.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -878,7 +878,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54034. Controlled zone B.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54034. Controlled zone B.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -890,7 +890,7 @@
    "fee": "paid",
    "capacity": 10,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54121. Controlled zone L.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54121. Controlled zone L.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -902,7 +902,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. Pay by RingGo, location 54145. Controlled zone R.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54145. Controlled zone R.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -914,7 +914,7 @@
    "fee": "paid",
    "capacity": 8,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54006. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54006. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -926,7 +926,7 @@
    "fee": "paid",
    "capacity": 10,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54035. Controlled zone B.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54035. Controlled zone B.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -938,7 +938,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54111. Controlled zone HE.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54111. Controlled zone HE.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -950,7 +950,7 @@
    "fee": "paid",
    "capacity": 4,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. Pay by RingGo, location 54182. Controlled zone W.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54182. Controlled zone W.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -962,7 +962,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. Pay by RingGo, location 54181. Controlled zone W.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54181. Controlled zone W.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -974,7 +974,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat at any time; free outside those hours. Pay by RingGo, location 54055. Controlled zone C.",
+   "rules": "Paid Mon–Sat at any time; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54055. Controlled zone C.",
    "charged": "1-6 00:00-24:00"
   },
   {
@@ -986,7 +986,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54036. Controlled zone B.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54036. Controlled zone B.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -998,7 +998,7 @@
    "fee": "paid",
    "capacity": 4,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54196. Controlled zone Z.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54196. Controlled zone Z.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -1010,7 +1010,7 @@
    "fee": "paid",
    "capacity": 4,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54037. Controlled zone B.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54037. Controlled zone B.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1022,7 +1022,7 @@
    "fee": "paid",
    "capacity": 12,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54100. Controlled zone F.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54100. Controlled zone F.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1034,7 +1034,7 @@
    "fee": "paid",
    "capacity": 13,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54130. Controlled zone N.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54130. Controlled zone N.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1046,7 +1046,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. On match days: Mon–Fri 10am–8.30pm Sat–Sun Noon–4.30pm. Pay by RingGo, location 54105. Controlled zone G.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. On match days: Mon–Fri 10am–8.30pm Sat–Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54105. Controlled zone G.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -1058,7 +1058,7 @@
    "fee": "paid",
    "capacity": 8,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54038. Controlled zone B.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54038. Controlled zone B.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1070,7 +1070,7 @@
    "fee": "paid",
    "capacity": 10,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54122. Controlled zone L. The bay is on the pavement.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54122. Controlled zone L. The bay is on the pavement.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1082,7 +1082,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54112. Controlled zone HE.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54112. Controlled zone HE.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -1094,7 +1094,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat at any time; free outside those hours. Pay by RingGo, location 54056. Controlled zone C.",
+   "rules": "Paid Mon–Sat at any time; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54056. Controlled zone C.",
    "charged": "1-6 00:00-24:00"
   },
   {
@@ -1106,7 +1106,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Mon–Sat 10.30am–3.30pm",
-   "rules": "Paid Mon–Sat 10.30am–3.30pm; free outside those hours. Pay by RingGo, location 54150. Controlled zone T.",
+   "rules": "Paid Mon–Sat 10.30am–3.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54150. Controlled zone T.",
    "charged": "1-6 10:30-15:30"
   },
   {
@@ -1118,7 +1118,7 @@
    "fee": "paid",
    "capacity": 14,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–Noon; free outside those hours. Pay by RingGo, location 54161. Controlled zone U.",
+   "rules": "Paid Mon–Fri 10am–Noon; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54161. Controlled zone U.",
    "charged": "1-5 10:00-12:00"
   },
   {
@@ -1130,7 +1130,7 @@
    "fee": "paid",
    "capacity": 4,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54094. Controlled zone E (MD).",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54094. Controlled zone E (MD).",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1142,7 +1142,7 @@
    "fee": "paid",
    "capacity": 21,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat at any time; free outside those hours. Pay by RingGo, location 54057. Controlled zone C.",
+   "rules": "Paid Mon–Sat at any time; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54057. Controlled zone C.",
    "charged": "1-6 00:00-24:00"
   },
   {
@@ -1154,7 +1154,7 @@
    "fee": "paid",
    "capacity": 33,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat at any time; free outside those hours. Pay by RingGo, location 54060. Controlled zone C.",
+   "rules": "Paid Mon–Sat at any time; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54060. Controlled zone C.",
    "charged": "1-6 00:00-24:00"
   },
   {
@@ -1166,7 +1166,7 @@
    "fee": "paid",
    "capacity": 18,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat at any time; free outside those hours. Pay by RingGo, location 54058. Controlled zone C.",
+   "rules": "Paid Mon–Sat at any time; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54058. Controlled zone C.",
    "charged": "1-6 00:00-24:00"
   },
   {
@@ -1178,7 +1178,7 @@
    "fee": "paid",
    "capacity": 30,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat at any time; free outside those hours. Pay by RingGo, location 54059. Controlled zone C.",
+   "rules": "Paid Mon–Sat at any time; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54059. Controlled zone C.",
    "charged": "1-6 00:00-24:00"
   },
   {
@@ -1190,7 +1190,7 @@
    "fee": "paid",
    "capacity": 9,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat at any time; free outside those hours. Pay by RingGo, location 54061. Controlled zone C.",
+   "rules": "Paid Mon–Sat at any time; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54061. Controlled zone C.",
    "charged": "1-6 00:00-24:00"
   },
   {
@@ -1202,7 +1202,7 @@
    "fee": "paid",
    "capacity": 15,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54076. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54076. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1214,7 +1214,7 @@
    "fee": "paid",
    "capacity": 8,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54189. Controlled zone Y.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54189. Controlled zone Y.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1226,7 +1226,7 @@
    "fee": "paid",
    "capacity": 10,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54039. Controlled zone B.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54039. Controlled zone B.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1238,7 +1238,7 @@
    "fee": "paid",
    "capacity": 8,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54077. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54077. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1250,7 +1250,7 @@
    "fee": "paid",
    "capacity": 8,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54131. Controlled zone P.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54131. Controlled zone P.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1262,7 +1262,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54197. Controlled zone Z.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54197. Controlled zone Z.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -1274,7 +1274,7 @@
    "fee": "paid",
    "capacity": 12,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54007. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54007. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1286,7 +1286,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54040. Controlled zone B.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54040. Controlled zone B.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1298,7 +1298,7 @@
    "fee": "paid",
    "capacity": 9,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54008. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54008. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1310,7 +1310,7 @@
    "fee": "paid",
    "capacity": 8,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54009. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54009. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1322,7 +1322,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54010. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54010. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1334,7 +1334,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54113. Controlled zone HE.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54113. Controlled zone HE.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -1346,7 +1346,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54198. Controlled zone Z.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54198. Controlled zone Z.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -1358,7 +1358,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54168. Controlled zone V.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54168. Controlled zone V.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1370,7 +1370,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54123. Controlled zone L.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54123. Controlled zone L.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1382,7 +1382,7 @@
    "fee": "paid",
    "capacity": 12,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54011. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54011. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1394,7 +1394,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54124. Controlled zone L.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54124. Controlled zone L.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1406,7 +1406,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54132. Controlled zone P.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54132. Controlled zone P.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1418,7 +1418,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 9.30am–4.30pm; free outside those hours. Pay by RingGo, location 54067. Controlled zone D.",
+   "rules": "Paid Mon–Fri 9.30am–4.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54067. Controlled zone D.",
    "charged": "1-5 09:30-16:30"
   },
   {
@@ -1430,7 +1430,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54156. Controlled zone TW.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54156. Controlled zone TW.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -1442,7 +1442,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54041. Controlled zone B.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54041. Controlled zone B.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1454,7 +1454,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54114. Controlled zone HE.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54114. Controlled zone HE.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -1466,7 +1466,7 @@
    "fee": "paid",
    "capacity": 12,
    "openingHours": "Any time",
-   "rules": "Paid at all times. Pay by RingGo, location 54095. Controlled zone E (MD).",
+   "rules": "Paid at all times. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54095. Controlled zone E (MD).",
    "charged": "always"
   },
   {
@@ -1478,7 +1478,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat–Sun Noon–4.30pm. Pay by RingGo, location 54139. Controlled zone Q.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat–Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54139. Controlled zone Q.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -1490,7 +1490,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. On match days: Mon–Fri 10am–8.30pm Sat–Sun Noon–4.30pm. Pay by RingGo, location 54106. Controlled zone G.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. On match days: Mon–Fri 10am–8.30pm Sat–Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54106. Controlled zone G.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -1502,7 +1502,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat–Sun Noon–4.30pm. Pay by RingGo, location 54140. Controlled zone Q.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat–Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54140. Controlled zone Q.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -1514,7 +1514,7 @@
    "fee": "paid",
    "capacity": 8,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54096. Controlled zone E (MD).",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54096. Controlled zone E (MD).",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1526,7 +1526,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid at all times. Pay by RingGo, location 54119. Controlled zone K.",
+   "rules": "Paid at all times. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54119. Controlled zone K.",
    "charged": "always"
   },
   {
@@ -1538,7 +1538,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. Pay by RingGo, location 54183. Controlled zone W.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54183. Controlled zone W.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -1550,7 +1550,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. Pay by RingGo, location 54184. Controlled zone W.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54184. Controlled zone W.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -1562,7 +1562,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. Pay by RingGo, location 54185. Controlled zone W.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54185. Controlled zone W.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -1574,7 +1574,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54115. Controlled zone HE.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54115. Controlled zone HE.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -1586,7 +1586,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54101. Controlled zone F.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54101. Controlled zone F.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1598,7 +1598,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. Pay by RingGo, location 54146. Controlled zone R.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54146. Controlled zone R.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -1610,7 +1610,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 9.30am–4.30pm; free outside those hours. Pay by RingGo, location 54068. Controlled zone D.",
+   "rules": "Paid Mon–Fri 9.30am–4.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54068. Controlled zone D.",
    "charged": "1-5 09:30-16:30"
   },
   {
@@ -1622,7 +1622,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 9.30am–4.30pm; free outside those hours. Pay by RingGo, location 54069. Controlled zone D.",
+   "rules": "Paid Mon–Fri 9.30am–4.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54069. Controlled zone D.",
    "charged": "1-5 09:30-16:30"
   },
   {
@@ -1634,7 +1634,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54042. Controlled zone B.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54042. Controlled zone B.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1646,7 +1646,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat–Sun Noon–4.30pm. Pay by RingGo, location 54141. Controlled zone Q.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat–Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54141. Controlled zone Q.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -1658,7 +1658,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat–Sun Noon–4.30pm. Pay by RingGo, location 54142. Controlled zone Q.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat–Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54142. Controlled zone Q.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -1670,7 +1670,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54043. Controlled zone B.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54043. Controlled zone B.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1682,7 +1682,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54169. Controlled zone V.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54169. Controlled zone V.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1694,7 +1694,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54170. Controlled zone V.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54170. Controlled zone V.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1706,7 +1706,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. Pay by RingGo, location 54147. Controlled zone R.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54147. Controlled zone R.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -1718,7 +1718,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54116. Controlled zone HE.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54116. Controlled zone HE.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -1730,7 +1730,7 @@
    "fee": "paid",
    "capacity": 12,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54157. Controlled zone TW.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54157. Controlled zone TW.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -1742,7 +1742,7 @@
    "fee": "paid",
    "capacity": 4,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–6.30pm Sun Noon–4.30pm. Pay by RingGo, location 54109. Controlled zone H.",
+   "rules": "Paid Mon–Sat 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–6.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54109. Controlled zone H.",
    "charged": "1-6 08:30-18:30"
   },
   {
@@ -1754,7 +1754,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54078. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54078. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1766,7 +1766,7 @@
    "fee": "paid",
    "capacity": 11,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54012. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54012. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1778,7 +1778,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54102. Controlled zone F.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54102. Controlled zone F.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1790,7 +1790,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54044. Controlled zone B.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54044. Controlled zone B.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1802,7 +1802,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–Noon; free outside those hours. Pay by RingGo, location 54162. Controlled zone U.",
+   "rules": "Paid Mon–Fri 10am–Noon; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54162. Controlled zone U.",
    "charged": "1-5 10:00-12:00"
   },
   {
@@ -1814,7 +1814,7 @@
    "fee": "paid",
    "capacity": 10,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54013. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54013. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1826,7 +1826,7 @@
    "fee": "paid",
    "capacity": 10,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54014. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54014. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1838,7 +1838,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 9.30am–4.30pm; free outside those hours. Pay by RingGo, location 54070. Controlled zone D.",
+   "rules": "Paid Mon–Fri 9.30am–4.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54070. Controlled zone D.",
    "charged": "1-5 09:30-16:30"
   },
   {
@@ -1850,7 +1850,7 @@
    "fee": "paid",
    "capacity": 3,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54171. Controlled zone V.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54171. Controlled zone V.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1862,7 +1862,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54172. Controlled zone V.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54172. Controlled zone V.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1874,7 +1874,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54173. Controlled zone V.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54173. Controlled zone V.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1886,7 +1886,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54174. Controlled zone V.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54174. Controlled zone V.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1898,7 +1898,7 @@
    "fee": "paid",
    "capacity": 10,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54151. Controlled zone T.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54151. Controlled zone T.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1910,7 +1910,7 @@
    "fee": "paid",
    "capacity": 4,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54158. Controlled zone TW.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54158. Controlled zone TW.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -1922,7 +1922,7 @@
    "fee": "paid",
    "capacity": 9,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54133. Controlled zone P.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54133. Controlled zone P.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1934,7 +1934,7 @@
    "fee": "paid",
    "capacity": 28,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54015. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54015. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1946,7 +1946,7 @@
    "fee": "paid",
    "capacity": 8,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54016. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54016. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1958,7 +1958,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54017. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54017. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1970,7 +1970,7 @@
    "fee": "paid",
    "capacity": 8,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54018. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54018. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1982,7 +1982,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54079. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54079. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -1994,7 +1994,7 @@
    "fee": "paid",
    "capacity": 12,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 9.30am–4.30pm; free outside those hours. Pay by RingGo, location 54071. Controlled zone D.",
+   "rules": "Paid Mon–Fri 9.30am–4.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54071. Controlled zone D.",
    "charged": "1-5 09:30-16:30"
   },
   {
@@ -2006,7 +2006,7 @@
    "fee": "paid",
    "capacity": 19,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54019. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54019. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2018,7 +2018,7 @@
    "fee": "paid",
    "capacity": 3,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54152. Controlled zone T.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54152. Controlled zone T.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2030,7 +2030,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat–Sun Noon–4.30pm. Pay by RingGo, location 54143. Controlled zone Q.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat–Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54143. Controlled zone Q.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -2042,7 +2042,7 @@
    "fee": "paid",
    "capacity": 4,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54153. Controlled zone T.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54153. Controlled zone T.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2054,7 +2054,7 @@
    "fee": "paid",
    "capacity": 8,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54080. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54080. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2066,7 +2066,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54081. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54081. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2078,7 +2078,7 @@
    "fee": "paid",
    "capacity": 17,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54082. Controlled zone E. The bay is on the pavement.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54082. Controlled zone E. The bay is on the pavement.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2090,7 +2090,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54083. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54083. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2102,7 +2102,7 @@
    "fee": "paid",
    "capacity": 31,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat at any time; free outside those hours. Pay by RingGo, location 54062. Controlled zone C.",
+   "rules": "Paid Mon–Sat at any time; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54062. Controlled zone C.",
    "charged": "1-6 00:00-24:00"
   },
   {
@@ -2114,7 +2114,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54084. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54084. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2126,7 +2126,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54199. Controlled zone Z.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54199. Controlled zone Z.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -2138,7 +2138,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54134. Controlled zone P.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54134. Controlled zone P.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2150,7 +2150,7 @@
    "fee": "paid",
    "capacity": 3,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54190. Controlled zone Y.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54190. Controlled zone Y.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2162,7 +2162,7 @@
    "fee": "paid",
    "capacity": 3,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54191. Controlled zone Y.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54191. Controlled zone Y.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2174,7 +2174,7 @@
    "fee": "paid",
    "capacity": 11,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54020. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54020. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2186,7 +2186,7 @@
    "fee": "paid",
    "capacity": 4,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54021. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54021. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2198,7 +2198,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54175. Controlled zone V.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54175. Controlled zone V.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2210,7 +2210,7 @@
    "fee": "paid",
    "capacity": 10,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54022. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54022. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2222,7 +2222,7 @@
    "fee": "paid",
    "capacity": 10,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54085. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54085. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2234,7 +2234,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. Pay by RingGo, location 54148. Controlled zone R.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54148. Controlled zone R.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -2246,7 +2246,7 @@
    "fee": "paid",
    "capacity": 2,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54176. Controlled zone V.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54176. Controlled zone V.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2258,7 +2258,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54086. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54086. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2270,7 +2270,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54192. Controlled zone Y.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54192. Controlled zone Y.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2282,7 +2282,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54154. Controlled zone T.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54154. Controlled zone T.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2294,7 +2294,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54023. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54023. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2306,7 +2306,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54087. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54087. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2318,7 +2318,7 @@
    "fee": "paid",
    "capacity": 21,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat at any time; free outside those hours. Pay by RingGo, location 54063. Controlled zone C.",
+   "rules": "Paid Mon–Sat at any time; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54063. Controlled zone C.",
    "charged": "1-6 00:00-24:00"
   },
   {
@@ -2330,7 +2330,7 @@
    "fee": "paid",
    "capacity": 3,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. On match days: Mon–Fri 10am–8.30pm Sat–Sun Noon–4.30pm. Pay by RingGo, location 54107. Controlled zone G.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. On match days: Mon–Fri 10am–8.30pm Sat–Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54107. Controlled zone G.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -2342,7 +2342,7 @@
    "fee": "paid",
    "capacity": 9,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54024. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54024. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2354,7 +2354,7 @@
    "fee": "paid",
    "capacity": 4,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54125. Controlled zone L.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54125. Controlled zone L.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2366,7 +2366,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54088. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54088. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2378,7 +2378,7 @@
    "fee": "paid",
    "capacity": 9,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54025. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54025. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2390,7 +2390,7 @@
    "fee": "paid",
    "capacity": 4,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54026. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54026. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2402,7 +2402,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat–Sun Noon–4.30pm. Pay by RingGo, location 54144. Controlled zone Q.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat–Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54144. Controlled zone Q.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -2414,7 +2414,7 @@
    "fee": "paid",
    "capacity": 10,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54027. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54027. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2426,7 +2426,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54089. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54089. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2438,7 +2438,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54028. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54028. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2450,7 +2450,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54135. Controlled zone P.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54135. Controlled zone P.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2462,7 +2462,7 @@
    "fee": "paid",
    "capacity": 10,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54090. Controlled zone E.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54090. Controlled zone E.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2474,7 +2474,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54126. Controlled zone L.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54126. Controlled zone L.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2486,7 +2486,7 @@
    "fee": "paid",
    "capacity": 11,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. On match days: Mon–Fri 10am–8.30pm Sat–Sun Noon–4.30pm. Pay by RingGo, location 54108. Controlled zone G.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. On match days: Mon–Fri 10am–8.30pm Sat–Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54108. Controlled zone G.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -2498,7 +2498,7 @@
    "fee": "paid",
    "capacity": 8,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54193. Controlled zone Y.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54193. Controlled zone Y.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2510,7 +2510,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54200. Controlled zone Z.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54200. Controlled zone Z.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -2522,7 +2522,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54103. Controlled zone F.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54103. Controlled zone F.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2534,7 +2534,7 @@
    "fee": "paid",
    "capacity": 15,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Sat at any time; free outside those hours. Pay by RingGo, location 54066. Controlled zone C.",
+   "rules": "Paid Mon–Sat at any time; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54066. Controlled zone C.",
    "charged": "1-6 00:00-24:00"
   },
   {
@@ -2546,7 +2546,7 @@
    "fee": "paid",
    "capacity": 11,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–Noon; free outside those hours. Pay by RingGo, location 54163. Controlled zone U.",
+   "rules": "Paid Mon–Fri 10am–Noon; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54163. Controlled zone U.",
    "charged": "1-5 10:00-12:00"
   },
   {
@@ -2558,7 +2558,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54136. Controlled zone P.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54136. Controlled zone P.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2570,7 +2570,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. Pay by RingGo, location 54186. Controlled zone W.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54186. Controlled zone W.",
    "charged": "1-5 08:30-18:30"
   },
   {
@@ -2582,7 +2582,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–Noon; free outside those hours. Pay by RingGo, location 54164. Controlled zone U.",
+   "rules": "Paid Mon–Fri 10am–Noon; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54164. Controlled zone U.",
    "charged": "1-5 10:00-12:00"
   },
   {
@@ -2594,7 +2594,7 @@
    "fee": "paid",
    "capacity": 13,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54045. Controlled zone B. Park at a right angle to the kerb.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54045. Controlled zone B. Park at a right angle to the kerb.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2606,7 +2606,7 @@
    "fee": "paid",
    "capacity": 12,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54046. Controlled zone B. Park at a right angle to the kerb.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54046. Controlled zone B. Park at a right angle to the kerb.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2618,7 +2618,7 @@
    "fee": "paid",
    "capacity": 5,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. Pay by RingGo, location 54194. Controlled zone Y. The bay is half on the pavement.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. On match days: Mon–Fri 8.30am–8.30pm Sat 8.30am–4.30pm Sun Noon–4.30pm. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54194. Controlled zone Y. The bay is half on the pavement.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2630,7 +2630,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–Noon; free outside those hours. Pay by RingGo, location 54165. Controlled zone U.",
+   "rules": "Paid Mon–Fri 10am–Noon; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54165. Controlled zone U.",
    "charged": "1-5 10:00-12:00"
   },
   {
@@ -2642,7 +2642,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54047. Controlled zone B.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54047. Controlled zone B.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2654,7 +2654,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. Pay by RingGo, location 54159. Controlled zone TW.",
+   "rules": "Paid Mon–Fri 10am–2pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54159. Controlled zone TW.",
    "charged": "1-5 10:00-14:00"
   },
   {
@@ -2666,7 +2666,7 @@
    "fee": "paid",
    "capacity": 6,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. Pay by RingGo, location 54029. Controlled zone A.",
+   "rules": "Paid Mon–Fri 8.30am–6.30pm Sat 8.30am–1.30pm; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54029. Controlled zone A.",
    "charged": "1-5 08:30-18:30;6 08:30-13:30"
   },
   {
@@ -2678,7 +2678,7 @@
    "fee": "paid",
    "capacity": 7,
    "openingHours": "Any time",
-   "rules": "Paid Mon–Fri 10am–Noon; free outside those hours. Pay by RingGo, location 54166. Controlled zone U.",
+   "rules": "Paid Mon–Fri 10am–Noon; free outside those hours. £1.15 a day (£0.57 for electric motorcycles). Pay by RingGo, location 54166. Controlled zone U.",
    "charged": "1-5 10:00-12:00"
   },
   {
